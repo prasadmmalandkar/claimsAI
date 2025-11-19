@@ -1,0 +1,599 @@
+Claim_ID,Patient_ID,Encounter_ID,Full_Name,Encounter_Date,Service_Date,CPT_Code,Description,Provider,Billed_Amount,Allowed_Amount,Paid_Amount,Claim_Submitted_Date,Claim_Processed_Date,Submission_Attempt,Claim_Status,Denial_Reason,Payer,Resubmission_Date,Final_Resolution_Date
+CLM000001,1,1,Brenda Roberts,1/14/2025,1/14/2025,90834,Psychotherapy 45 min,Dr. Lee,130,101.17,101.17,1/15/2025,1/24/2025,1,Approved,,Aetna,,1/24/2025
+CLM000002,2,2,Susan Wong,7/13/2025,7/13/2025,59400,OB Global Care,Dr. Smith,1200,900.64,0,7/15/2025,7/23/2025,1,Denied,CO-97: Non-covered service,Medicaid,7/28/2025,
+CLM000003,2,2,Susan Wong,7/13/2025,7/13/2025,59400,OB Global Care,Dr. Smith,1200,900.64,900.64,7/15/2025,7/20/2025,2,Approved,,Medicaid,,7/20/2025
+CLM000004,3,3,Laurie Osborne,3/25/2025,3/25/2025,76819,Fetal Biophysical Profile,Dr. Patel,180,169.17,169.17,3/26/2025,4/1/2025,1,Approved,,Medicaid,,4/1/2025
+CLM000005,3,4,Laurie Osborne,6/29/2025,6/29/2025,77080,DEXA Scan,Dr. Smith,150,126.82,0,7/2/2025,7/9/2025,1,Denied,OA-23: Preventive not covered,Medicaid,7/14/2025,
+CLM000006,3,4,Laurie Osborne,6/29/2025,6/29/2025,77080,DEXA Scan,Dr. Smith,150,126.82,126.82,6/30/2025,7/9/2025,2,Approved,,Medicaid,,7/9/2025
+CLM000007,4,5,Carl Robinson,8/28/2025,8/28/2025,90471,Flu Vaccine Admin,NP Lee,25,21.37,21.37,8/29/2025,9/2/2025,1,Approved,,Medicare,,9/2/2025
+CLM000008,5,6,Micah Toon,9/29/2025,9/29/2025,99214,Office Visit - Level 4,Dr. Patel,185,162.41,0,10/2/2025,10/11/2025,1,Denied,CO-97: Charge exceeds fee schedule,Aetna,10/16/2025,
+CLM000009,5,6,Micah Toon,9/29/2025,9/29/2025,99214,Office Visit - Level 4,Dr. Patel,185,162.41,162.41,10/2/2025,10/10/2025,2,Approved,,Aetna,,10/10/2025
+CLM000010,5,7,Micah Toon,4/30/2025,4/30/2025,77080,DEXA Scan,Dr. Smith,150,124.98,124.98,5/2/2025,5/6/2025,1,Approved,,Aetna,,5/6/2025
+CLM000011,6,8,Francis Molina,10/11/2025,10/11/2025,94640,Nebulizer Treatment,Dr. Smith,45,41.01,41.01,10/13/2025,10/17/2025,1,Approved,,Blue Cross,,10/17/2025
+CLM000012,7,9,Brenda Sharpe,1/28/2025,1/28/2025,99203,New Patient - Level 3,Dr. Patel,170,132.76,132.76,1/29/2025,2/4/2025,1,Approved,,Medicare,,2/4/2025
+CLM000013,8,10,Eric Sparano,9/4/2025,9/4/2025,76819,Fetal Biophysical Profile,Dr. Patel,180,150.66,150.66,9/6/2025,9/9/2025,1,Approved,,Aetna,,9/9/2025
+CLM000014,9,11,Donny Whitmore,9/18/2025,9/18/2025,83036,HbA1c Test,Dr. Lee,25,20.59,0,9/19/2025,9/25/2025,1,Denied,CO-45: Non-covered service,Aetna,9/30/2025,
+CLM000015,9,11,Donny Whitmore,9/18/2025,9/18/2025,83036,HbA1c Test,Dr. Lee,25,20.59,20.59,9/21/2025,9/27/2025,2,Approved,,Aetna,,9/27/2025
+CLM000016,10,12,Melissa Flynn,2/7/2025,2/7/2025,90834,Psychotherapy 45 min,Dr. Johnson,130,95.72,95.72,2/8/2025,2/18/2025,1,Approved,,Medicaid,,2/18/2025
+CLM000017,10,13,Melissa Flynn,10/28/2025,10/28/2025,59400,OB Global Care,Dr. Smith,1200,1091.38,1091.38,10/31/2025,11/6/2025,1,Approved,,Medicaid,,11/6/2025
+CLM000018,10,14,Melissa Flynn,9/19/2025,9/19/2025,90471,Flu Vaccine Admin,Dr. Johnson,25,20.08,0,9/22/2025,10/1/2025,1,Denied,CO-97: Preventive not covered,Medicaid,10/6/2025,
+CLM000019,10,14,Melissa Flynn,9/19/2025,9/19/2025,90471,Flu Vaccine Admin,Dr. Johnson,25,20.08,20.08,9/21/2025,9/28/2025,2,Approved,,Medicaid,,9/28/2025
+CLM000020,10,15,Melissa Flynn,10/4/2025,10/4/2025,90471,Flu Vaccine Admin,NP Lee,25,21.92,0,10/6/2025,10/15/2025,1,Denied,CO-97: Service included in another,Medicaid,10/20/2025,
+CLM000021,10,15,Melissa Flynn,10/4/2025,10/4/2025,90471,Flu Vaccine Admin,NP Lee,25,21.92,0,10/5/2025,10/13/2025,2,Denied,OA-23: Service included in another,Medicaid,10/18/2025,
+CLM000022,10,15,Melissa Flynn,10/4/2025,10/4/2025,90471,Flu Vaccine Admin,NP Lee,25,21.92,21.92,10/5/2025,10/10/2025,3,Approved,,Medicaid,,10/10/2025
+CLM000023,11,16,Frank Davis,7/28/2025,7/28/2025,99396,Periodic GYN Exam,Dr. Lee,145,113.16,0,7/31/2025,8/6/2025,1,Denied,OA-23: Preventive not covered,UnitedHealth,8/11/2025,
+CLM000024,11,16,Frank Davis,7/28/2025,7/28/2025,99396,Periodic GYN Exam,Dr. Lee,145,113.16,113.16,7/29/2025,8/2/2025,2,Approved,,UnitedHealth,,8/2/2025
+CLM000025,11,17,Frank Davis,6/26/2025,6/26/2025,99203,New Patient - Level 3,Dr. Lee,170,160.69,160.69,6/29/2025,7/9/2025,1,Approved,,UnitedHealth,,7/9/2025
+CLM000026,12,18,Diane Rasor,3/1/2025,3/1/2025,90471,Flu Vaccine Admin,Dr. Patel,25,20.85,20.85,3/4/2025,3/10/2025,1,Approved,,UnitedHealth,,3/10/2025
+CLM000027,12,19,Diane Rasor,10/12/2025,10/12/2025,90834,Psychotherapy 45 min,Dr. Lee,130,114.4,114.4,10/15/2025,10/21/2025,1,Approved,,UnitedHealth,,10/21/2025
+CLM000028,12,20,Diane Rasor,10/16/2025,10/16/2025,84153,PSA Screening,Dr. Patel,40,32.65,32.65,10/17/2025,10/27/2025,1,Approved,,UnitedHealth,,10/27/2025
+CLM000029,13,21,Agnes Marsh,8/9/2025,8/9/2025,84153,PSA Screening,Dr. Smith,40,34.19,34.19,8/11/2025,8/15/2025,1,Approved,,UnitedHealth,,8/15/2025
+CLM000030,14,22,Maria Anchors,2/7/2025,2/7/2025,93000,EKG with Interpretation,Dr. Lee,75,70.37,70.37,2/10/2025,2/20/2025,1,Approved,,Aetna,,2/20/2025
+CLM000031,14,23,Maria Anchors,6/3/2025,6/3/2025,11981,Contraceptive Implant Insert,NP Lee,450,377.89,377.89,6/5/2025,6/15/2025,1,Approved,,Aetna,,6/15/2025
+CLM000032,14,24,Maria Anchors,12/31/2025,12/31/2025,11981,Contraceptive Implant Insert,Dr. Smith,450,412.6,412.6,1/3/2026,1/11/2026,1,Approved,,Aetna,,1/11/2026
+CLM000033,14,25,Maria Anchors,9/21/2025,9/21/2025,95810,Polysomnography,Dr. Smith,1200,859.62,859.62,9/24/2025,10/1/2025,1,Approved,,Aetna,,10/1/2025
+CLM000034,15,26,John Larsen,10/22/2025,10/22/2025,77080,DEXA Scan,Dr. Lee,150,140.53,140.53,10/25/2025,11/4/2025,1,Approved,,No Insurance,,11/4/2025
+CLM000035,16,27,Mary Chandler,10/16/2025,10/16/2025,99214,Office Visit - Level 4,Dr. Lee,185,149.43,149.43,10/17/2025,10/26/2025,1,Approved,,Blue Cross,,10/26/2025
+CLM000036,16,28,Mary Chandler,8/30/2025,8/30/2025,93000,EKG with Interpretation,Dr. Lee,75,56.54,56.54,9/2/2025,9/9/2025,1,Approved,,Blue Cross,,9/9/2025
+CLM000037,16,29,Mary Chandler,7/15/2025,7/15/2025,94640,Nebulizer Treatment,NP Lee,45,35.22,35.22,7/18/2025,7/27/2025,1,Approved,,Blue Cross,,7/27/2025
+CLM000038,17,30,Greg Murphy,4/12/2025,4/12/2025,94640,Nebulizer Treatment,Dr. Patel,45,33.12,33.12,4/15/2025,4/23/2025,1,Approved,,Medicare,,4/23/2025
+CLM000039,17,31,Greg Murphy,4/1/2025,4/1/2025,93000,EKG with Interpretation,Dr. Lee,75,68.68,0,4/2/2025,4/10/2025,1,Denied,OA-23: Claim lacks information,Medicare,4/15/2025,
+CLM000040,17,31,Greg Murphy,4/1/2025,4/1/2025,93000,EKG with Interpretation,Dr. Lee,75,68.68,0,4/2/2025,4/6/2025,2,Denied,OA-23: Non-covered service,Medicare,4/11/2025,
+CLM000041,17,31,Greg Murphy,4/1/2025,4/1/2025,93000,EKG with Interpretation,Dr. Lee,75,68.68,68.68,4/4/2025,4/9/2025,3,Approved,,Medicare,,4/9/2025
+CLM000042,17,32,Greg Murphy,3/10/2026,3/10/2026,77080,DEXA Scan,NP Lee,150,132.47,132.47,3/13/2026,3/18/2026,1,Approved,,Medicare,,3/18/2026
+CLM000043,18,33,Julie Newsome,5/22/2025,5/22/2025,99214,Office Visit - Level 4,Dr. Smith,185,168.15,168.15,5/24/2025,5/28/2025,1,Approved,,UnitedHealth,,5/28/2025
+CLM000044,18,34,Julie Newsome,11/6/2025,11/6/2025,99214,Office Visit - Level 4,Dr. Smith,185,144.85,144.85,11/8/2025,11/17/2025,1,Approved,,UnitedHealth,,11/17/2025
+CLM000045,18,35,Julie Newsome,1/7/2026,1/7/2026,59400,OB Global Care,Dr. Lee,1200,1081.47,1081.47,1/9/2026,1/14/2026,1,Approved,,UnitedHealth,,1/14/2026
+CLM000046,19,36,Charles Shirley,10/1/2025,10/1/2025,90471,Flu Vaccine Admin,Dr. Johnson,25,22.8,22.8,10/3/2025,10/11/2025,1,Approved,,Aetna,,10/11/2025
+CLM000047,20,37,Sharon Miller,1/28/2025,1/28/2025,99396,Periodic GYN Exam,Dr. Smith,145,107.93,107.93,1/30/2025,2/9/2025,1,Approved,,Medicaid,,2/9/2025
+CLM000048,20,38,Sharon Miller,11/18/2025,11/18/2025,95810,Polysomnography,NP Lee,1200,867.22,867.22,11/19/2025,11/25/2025,1,Approved,,Medicaid,,11/25/2025
+CLM000049,21,39,William Torres,4/29/2025,4/29/2025,81001,Urinalysis,Dr. Smith,15,11.82,11.82,4/30/2025,5/8/2025,1,Approved,,Medicare,,5/8/2025
+CLM000050,22,40,Clyde Irizarry,9/10/2025,9/10/2025,99215,Office Visit - Level 5,Dr. Johnson,220,178.85,178.85,9/12/2025,9/15/2025,1,Approved,,UnitedHealth,,9/15/2025
+CLM000051,22,41,Clyde Irizarry,7/23/2025,7/23/2025,99213,Office Visit - Level 3,Dr. Lee,120,110.38,110.38,7/26/2025,7/29/2025,1,Approved,,UnitedHealth,,7/29/2025
+CLM000052,23,42,Ann Walker,2/15/2025,2/15/2025,90471,Flu Vaccine Admin,NP Lee,25,21.77,21.77,2/16/2025,2/19/2025,1,Approved,,Medicaid,,2/19/2025
+CLM000053,24,43,Juanita Pendry,10/10/2025,10/10/2025,99215,Office Visit - Level 5,Dr. Patel,220,154.26,154.26,10/11/2025,10/19/2025,1,Approved,,UnitedHealth,,10/19/2025
+CLM000054,24,44,Juanita Pendry,11/4/2025,11/4/2025,94640,Nebulizer Treatment,Dr. Lee,45,41.17,0,11/5/2025,11/15/2025,1,Denied,CO-45: Preventive not covered,UnitedHealth,11/20/2025,
+CLM000055,24,44,Juanita Pendry,11/4/2025,11/4/2025,94640,Nebulizer Treatment,Dr. Lee,45,41.17,41.17,11/5/2025,11/13/2025,2,Approved,,UnitedHealth,,11/13/2025
+CLM000056,25,45,Paul Lynch,7/13/2025,7/13/2025,84153,PSA Screening,Dr. Lee,40,28.97,28.97,7/14/2025,7/22/2025,1,Approved,,Medicaid,,7/22/2025
+CLM000057,25,46,Paul Lynch,5/19/2025,5/19/2025,99213,Office Visit - Level 3,Dr. Patel,120,101.22,0,5/22/2025,5/27/2025,1,Denied,OA-23: Charge exceeds fee schedule,Medicaid,6/1/2025,
+CLM000058,25,46,Paul Lynch,5/19/2025,5/19/2025,99213,Office Visit - Level 3,Dr. Patel,120,101.22,101.22,5/21/2025,5/24/2025,2,Approved,,Medicaid,,5/24/2025
+CLM000059,26,47,Julie Oswalt,2/5/2025,2/5/2025,81001,Urinalysis,Dr. Patel,15,12.83,0,2/6/2025,2/13/2025,1,Denied,CO-97: Claim lacks information,Medicaid,2/18/2025,
+CLM000060,26,47,Julie Oswalt,2/5/2025,2/5/2025,81001,Urinalysis,Dr. Patel,15,12.83,12.83,2/7/2025,2/12/2025,2,Approved,,Medicaid,,2/12/2025
+CLM000061,27,48,Joan Campbell,5/4/2025,5/4/2025,99396,Periodic GYN Exam,Dr. Lee,145,122.89,122.89,5/5/2025,5/15/2025,1,Approved,,Medicaid,,5/15/2025
+CLM000062,27,49,Joan Campbell,11/13/2025,11/13/2025,84439,TSH Test,Dr. Lee,30,22.45,22.45,11/16/2025,11/24/2025,1,Approved,,Medicaid,,11/24/2025
+CLM000063,27,50,Joan Campbell,5/25/2025,5/25/2025,76819,Fetal Biophysical Profile,NP Lee,180,168.2,0,5/28/2025,6/6/2025,1,Denied,PR-96: Claim lacks information,Medicaid,6/11/2025,
+CLM000064,27,50,Joan Campbell,5/25/2025,5/25/2025,76819,Fetal Biophysical Profile,NP Lee,180,168.2,168.2,5/28/2025,6/1/2025,2,Approved,,Medicaid,,6/1/2025
+CLM000065,28,51,Jewel Medas,3/12/2025,3/12/2025,99203,New Patient - Level 3,Dr. Lee,170,133.38,133.38,3/13/2025,3/23/2025,1,Approved,,Medicaid,,3/23/2025
+CLM000066,29,52,Ethel Geralds,2/8/2025,2/8/2025,94640,Nebulizer Treatment,Dr. Johnson,45,33.62,33.62,2/10/2025,2/13/2025,1,Approved,,Blue Cross,,2/13/2025
+CLM000067,30,53,Leonard Slater,3/13/2025,3/13/2025,99213,Office Visit - Level 3,Dr. Patel,120,111.5,0,3/16/2025,3/20/2025,1,Denied,OA-23: Claim lacks information,No Insurance,3/25/2025,
+CLM000068,30,53,Leonard Slater,3/13/2025,3/13/2025,99213,Office Visit - Level 3,Dr. Patel,120,111.5,111.5,3/16/2025,3/24/2025,2,Approved,,No Insurance,,3/24/2025
+CLM000069,31,54,Jamie Isbell,2/20/2025,2/20/2025,84439,TSH Test,Dr. Lee,30,27.84,27.84,2/23/2025,3/4/2025,1,Approved,,Aetna,,3/4/2025
+CLM000070,31,55,Jamie Isbell,2/13/2025,2/13/2025,84153,PSA Screening,NP Lee,40,35.57,35.57,2/15/2025,2/23/2025,1,Approved,,Aetna,,2/23/2025
+CLM000071,31,56,Jamie Isbell,8/24/2025,8/24/2025,99214,Office Visit - Level 4,Dr. Smith,185,135.77,135.77,8/26/2025,9/4/2025,1,Approved,,Aetna,,9/4/2025
+CLM000072,32,57,Mary Carroll,2/25/2025,2/25/2025,11981,Contraceptive Implant Insert,Dr. Johnson,450,360.48,360.48,2/27/2025,3/2/2025,1,Approved,,UnitedHealth,,3/2/2025
+CLM000073,32,58,Mary Carroll,11/23/2025,11/23/2025,95810,Polysomnography,Dr. Johnson,1200,987.37,987.37,11/25/2025,12/4/2025,1,Approved,,UnitedHealth,,12/4/2025
+CLM000074,33,59,Ruby Jansen,8/21/2025,8/21/2025,93000,EKG with Interpretation,Dr. Lee,75,58.24,0,8/23/2025,8/26/2025,1,Denied,OA-23: Claim lacks information,Medicare,8/31/2025,
+CLM000075,33,59,Ruby Jansen,8/21/2025,8/21/2025,93000,EKG with Interpretation,Dr. Lee,75,58.24,0,8/22/2025,8/26/2025,2,Denied,CO-97: Preventive not covered,Medicare,8/31/2025,
+CLM000076,33,59,Ruby Jansen,8/21/2025,8/21/2025,93000,EKG with Interpretation,Dr. Lee,75,58.24,58.24,8/24/2025,8/29/2025,3,Approved,,Medicare,,8/29/2025
+CLM000077,34,60,Susan Farkas,8/5/2025,8/5/2025,99213,Office Visit - Level 3,Dr. Patel,120,103.23,103.23,8/8/2025,8/11/2025,1,Approved,,No Insurance,,8/11/2025
+CLM000078,34,61,Susan Farkas,12/4/2025,12/4/2025,99203,New Patient - Level 3,NP Lee,170,121.01,121.01,12/5/2025,12/13/2025,1,Approved,,No Insurance,,12/13/2025
+CLM000079,34,62,Susan Farkas,7/18/2025,7/18/2025,83036,HbA1c Test,Dr. Johnson,25,23.53,23.53,7/21/2025,7/30/2025,1,Approved,,No Insurance,,7/30/2025
+CLM000080,35,63,Robert Henley,10/18/2025,10/18/2025,99215,Office Visit - Level 5,NP Lee,220,194.62,194.62,10/19/2025,10/27/2025,1,Approved,,No Insurance,,10/27/2025
+CLM000081,36,64,Edward Young,4/15/2025,4/15/2025,90834,Psychotherapy 45 min,Dr. Johnson,130,113.14,113.14,4/16/2025,4/20/2025,1,Approved,,Medicaid,,4/20/2025
+CLM000082,37,65,Elizabeth Pinkett,8/2/2025,8/2/2025,99203,New Patient - Level 3,Dr. Smith,170,138.43,138.43,8/3/2025,8/11/2025,1,Approved,,Medicare,,8/11/2025
+CLM000083,37,66,Elizabeth Pinkett,10/18/2025,10/18/2025,76819,Fetal Biophysical Profile,Dr. Lee,180,129.28,129.28,10/19/2025,10/22/2025,1,Approved,,Medicare,,10/22/2025
+CLM000084,38,67,Gloria Ephriam,2/8/2025,2/8/2025,77080,DEXA Scan,NP Lee,150,106.7,106.7,2/11/2025,2/15/2025,1,Approved,,Medicaid,,2/15/2025
+CLM000085,39,68,Donald Rollins,7/16/2025,7/16/2025,59400,OB Global Care,NP Lee,1200,1117.29,1117.29,7/17/2025,7/25/2025,1,Approved,,Medicaid,,7/25/2025
+CLM000086,39,69,Donald Rollins,5/14/2025,5/14/2025,84153,PSA Screening,NP Lee,40,37.84,0,5/15/2025,5/23/2025,1,Denied,PR-96: Claim lacks information,Medicaid,5/28/2025,
+CLM000087,39,69,Donald Rollins,5/14/2025,5/14/2025,84153,PSA Screening,NP Lee,40,37.84,0,5/15/2025,5/20/2025,2,Denied,OA-23: Charge exceeds fee schedule,Medicaid,5/25/2025,
+CLM000088,39,69,Donald Rollins,5/14/2025,5/14/2025,84153,PSA Screening,NP Lee,40,37.84,37.84,5/17/2025,5/24/2025,3,Approved,,Medicaid,,5/24/2025
+CLM000089,40,70,Beverly Wolfe,3/18/2025,3/18/2025,99215,Office Visit - Level 5,Dr. Johnson,220,202.51,202.51,3/21/2025,3/28/2025,1,Approved,,UnitedHealth,,3/28/2025
+CLM000090,41,71,Clarence Stephenson,3/12/2025,3/12/2025,99215,Office Visit - Level 5,NP Lee,220,165.27,0,3/15/2025,3/22/2025,1,Denied,PR-96: Duplicate service,Medicare,3/27/2025,
+CLM000091,41,71,Clarence Stephenson,3/12/2025,3/12/2025,99215,Office Visit - Level 5,NP Lee,220,165.27,165.27,3/13/2025,3/22/2025,2,Approved,,Medicare,,3/22/2025
+CLM000092,42,72,Claude Mulder,8/18/2025,8/18/2025,59400,OB Global Care,Dr. Smith,1200,1087.07,1087.07,8/19/2025,8/29/2025,1,Approved,,Medicare,,8/29/2025
+CLM000093,42,73,Claude Mulder,6/14/2025,6/14/2025,90834,Psychotherapy 45 min,Dr. Johnson,130,99.24,99.24,6/17/2025,6/26/2025,1,Approved,,Medicare,,6/26/2025
+CLM000094,43,74,Daniel Barnas,9/15/2025,9/15/2025,94640,Nebulizer Treatment,Dr. Smith,45,31.97,31.97,9/16/2025,9/22/2025,1,Approved,,Medicare,,9/22/2025
+CLM000095,44,75,Caroline Perez,10/8/2025,10/8/2025,11981,Contraceptive Implant Insert,Dr. Smith,450,322.93,322.93,10/9/2025,10/19/2025,1,Approved,,Aetna,,10/19/2025
+CLM000096,44,76,Caroline Perez,3/11/2025,3/11/2025,77080,DEXA Scan,NP Lee,150,107.49,107.49,3/12/2025,3/19/2025,1,Approved,,Aetna,,3/19/2025
+CLM000097,45,77,Bryan Garcia,8/29/2025,8/29/2025,76819,Fetal Biophysical Profile,Dr. Johnson,180,168.99,168.99,9/1/2025,9/10/2025,1,Approved,,Blue Cross,,9/10/2025
+CLM000098,46,78,Tasha Peterson,1/23/2025,1/23/2025,90834,Psychotherapy 45 min,NP Lee,130,100.26,100.26,1/26/2025,2/2/2025,1,Approved,,Blue Cross,,2/2/2025
+CLM000099,47,79,Pamela Astorga,7/8/2025,7/8/2025,11981,Contraceptive Implant Insert,Dr. Patel,450,327.21,327.21,7/9/2025,7/13/2025,1,Approved,,Medicare,,7/13/2025
+CLM000100,47,80,Pamela Astorga,8/3/2025,8/3/2025,93000,EKG with Interpretation,Dr. Johnson,75,62.9,62.9,8/4/2025,8/7/2025,1,Approved,,Medicare,,8/7/2025
+CLM000101,48,81,Cheryl Siciliano,7/7/2025,7/7/2025,76819,Fetal Biophysical Profile,Dr. Smith,180,147.1,147.1,7/8/2025,7/11/2025,1,Approved,,Aetna,,7/11/2025
+CLM000102,48,82,Cheryl Siciliano,11/21/2025,11/21/2025,76819,Fetal Biophysical Profile,Dr. Smith,180,163.49,163.49,11/24/2025,11/28/2025,1,Approved,,Aetna,,11/28/2025
+CLM000103,49,83,Deborah Marlow,2/14/2025,2/14/2025,84153,PSA Screening,NP Lee,40,30.42,30.42,2/16/2025,2/21/2025,1,Approved,,No Insurance,,2/21/2025
+CLM000104,50,84,Clyde Henry,2/3/2025,2/3/2025,76819,Fetal Biophysical Profile,Dr. Lee,180,145.89,145.89,2/6/2025,2/12/2025,1,Approved,,Medicaid,,2/12/2025
+CLM000105,50,85,Clyde Henry,11/8/2025,11/8/2025,11981,Contraceptive Implant Insert,NP Lee,450,401.46,401.46,11/9/2025,11/12/2025,1,Approved,,Medicaid,,11/12/2025
+CLM000106,50,86,Clyde Henry,12/10/2025,12/10/2025,81001,Urinalysis,Dr. Johnson,15,14.06,14.06,12/12/2025,12/17/2025,1,Approved,,Medicaid,,12/17/2025
+CLM000107,51,87,Lisa Hanson,6/22/2025,6/22/2025,99213,Office Visit - Level 3,NP Lee,120,94.5,94.5,6/25/2025,6/28/2025,1,Approved,,No Insurance,,6/28/2025
+CLM000108,51,88,Lisa Hanson,11/24/2025,11/24/2025,81001,Urinalysis,Dr. Lee,15,11.97,11.97,11/26/2025,11/30/2025,1,Approved,,No Insurance,,11/30/2025
+CLM000109,51,89,Lisa Hanson,11/20/2025,11/20/2025,84153,PSA Screening,Dr. Johnson,40,30.25,30.25,11/22/2025,12/2/2025,1,Approved,,No Insurance,,12/2/2025
+CLM000110,52,90,George Fitzpatrick,8/3/2025,8/3/2025,83036,HbA1c Test,Dr. Smith,25,17.66,17.66,8/4/2025,8/11/2025,1,Approved,,Medicare,,8/11/2025
+CLM000111,52,91,George Fitzpatrick,9/21/2025,9/21/2025,95810,Polysomnography,NP Lee,1200,1007.06,1007.06,9/23/2025,9/26/2025,1,Approved,,Medicare,,9/26/2025
+CLM000112,52,92,George Fitzpatrick,12/1/2025,12/1/2025,99203,New Patient - Level 3,Dr. Johnson,170,123.73,123.73,12/4/2025,12/7/2025,1,Approved,,Medicare,,12/7/2025
+CLM000113,53,93,Jason Morin,6/23/2025,6/23/2025,84439,TSH Test,NP Lee,30,25.64,25.64,6/25/2025,7/3/2025,1,Approved,,UnitedHealth,,7/3/2025
+CLM000114,53,94,Jason Morin,11/21/2025,11/21/2025,99396,Periodic GYN Exam,Dr. Johnson,145,102.89,0,11/24/2025,11/30/2025,1,Denied,CO-16: Non-covered service,UnitedHealth,12/5/2025,
+CLM000115,53,94,Jason Morin,11/21/2025,11/21/2025,99396,Periodic GYN Exam,Dr. Johnson,145,102.89,102.89,11/22/2025,11/25/2025,2,Approved,,UnitedHealth,,11/25/2025
+CLM000116,54,95,Patsy Garrett,1/14/2025,1/14/2025,77080,DEXA Scan,NP Lee,150,135.51,135.51,1/15/2025,1/21/2025,1,Approved,,No Insurance,,1/21/2025
+CLM000117,54,96,Patsy Garrett,6/6/2025,6/6/2025,99203,New Patient - Level 3,Dr. Lee,170,151.39,151.39,6/9/2025,6/13/2025,1,Approved,,No Insurance,,6/13/2025
+CLM000118,54,97,Patsy Garrett,7/1/2025,7/1/2025,99396,Periodic GYN Exam,NP Lee,145,102.22,0,7/3/2025,7/12/2025,1,Denied,CO-97: Duplicate service,No Insurance,7/17/2025,
+CLM000119,54,97,Patsy Garrett,7/1/2025,7/1/2025,99396,Periodic GYN Exam,NP Lee,145,102.22,102.22,7/4/2025,7/13/2025,2,Approved,,No Insurance,,7/13/2025
+CLM000120,55,98,Audrey Jenkins,9/8/2025,9/8/2025,77080,DEXA Scan,Dr. Patel,150,121.86,121.86,9/11/2025,9/21/2025,1,Approved,,No Insurance,,9/21/2025
+CLM000121,56,99,Edward Rivas,2/25/2025,2/25/2025,94640,Nebulizer Treatment,Dr. Smith,45,38.39,38.39,2/28/2025,3/10/2025,1,Approved,,No Insurance,,3/10/2025
+CLM000122,57,100,Timothy Konwinski,2/15/2025,2/15/2025,94640,Nebulizer Treatment,Dr. Lee,45,36.89,0,2/17/2025,2/25/2025,1,Denied,CO-45: Charge exceeds fee schedule,No Insurance,3/2/2025,
+CLM000123,57,100,Timothy Konwinski,2/15/2025,2/15/2025,94640,Nebulizer Treatment,Dr. Lee,45,36.89,36.89,2/17/2025,2/22/2025,2,Approved,,No Insurance,,2/22/2025
+CLM000124,58,101,Ramiro Munoz,2/27/2025,2/27/2025,83036,HbA1c Test,Dr. Smith,25,23.52,23.52,3/1/2025,3/6/2025,1,Approved,,UnitedHealth,,3/6/2025
+CLM000125,59,102,Maria Janssen,5/17/2025,5/17/2025,81001,Urinalysis,Dr. Johnson,15,11.88,11.88,5/19/2025,5/24/2025,1,Approved,,Medicare,,5/24/2025
+CLM000126,60,103,Glenda Delagarza,7/11/2025,7/11/2025,59400,OB Global Care,NP Lee,1200,852.77,852.77,7/14/2025,7/20/2025,1,Approved,,Aetna,,7/20/2025
+CLM000127,61,104,Roy Edwards,9/19/2025,9/19/2025,99213,Office Visit - Level 3,Dr. Lee,120,113.62,113.62,9/22/2025,9/30/2025,1,Approved,,Medicare,,9/30/2025
+CLM000128,62,105,Bruce Davis,3/11/2025,3/11/2025,93000,EKG with Interpretation,Dr. Lee,75,56.4,56.4,3/13/2025,3/23/2025,1,Approved,,UnitedHealth,,3/23/2025
+CLM000129,63,106,Sheila Pedro,4/28/2025,4/28/2025,95810,Polysomnography,Dr. Smith,1200,1060.03,1060.03,4/30/2025,5/10/2025,1,Approved,,Medicare,,5/10/2025
+CLM000130,63,107,Sheila Pedro,5/20/2025,5/20/2025,99203,New Patient - Level 3,Dr. Lee,170,134.45,134.45,5/22/2025,5/27/2025,1,Approved,,Medicare,,5/27/2025
+CLM000131,64,108,Angela Roffe,7/31/2025,7/31/2025,90471,Flu Vaccine Admin,NP Lee,25,22.02,22.02,8/1/2025,8/7/2025,1,Approved,,No Insurance,,8/7/2025
+CLM000132,64,109,Angela Roffe,9/27/2025,9/27/2025,99396,Periodic GYN Exam,Dr. Smith,145,122.1,0,9/30/2025,10/8/2025,1,Denied,PR-96: Preventive not covered,No Insurance,10/13/2025,
+CLM000133,64,109,Angela Roffe,9/27/2025,9/27/2025,99396,Periodic GYN Exam,Dr. Smith,145,122.1,122.1,9/29/2025,10/7/2025,2,Approved,,No Insurance,,10/7/2025
+CLM000134,65,110,Eva Nelson,4/8/2025,4/8/2025,90471,Flu Vaccine Admin,Dr. Smith,25,21.53,21.53,4/9/2025,4/19/2025,1,Approved,,Blue Cross,,4/19/2025
+CLM000135,65,111,Eva Nelson,2/20/2025,2/20/2025,90834,Psychotherapy 45 min,Dr. Lee,130,94.53,94.53,2/22/2025,3/3/2025,1,Approved,,Blue Cross,,3/3/2025
+CLM000136,66,112,Janet Hodges,10/16/2025,10/16/2025,94640,Nebulizer Treatment,Dr. Johnson,45,32.07,32.07,10/19/2025,10/24/2025,1,Approved,,UnitedHealth,,10/24/2025
+CLM000137,67,113,Anna Yard,10/5/2025,10/5/2025,99213,Office Visit - Level 3,Dr. Patel,120,103.79,0,10/7/2025,10/12/2025,1,Denied,PR-96: Claim lacks information,Medicare,10/17/2025,
+CLM000138,67,113,Anna Yard,10/5/2025,10/5/2025,99213,Office Visit - Level 3,Dr. Patel,120,103.79,103.79,10/8/2025,10/14/2025,2,Approved,,Medicare,,10/14/2025
+CLM000139,68,114,Joan Allard,5/21/2025,5/21/2025,81001,Urinalysis,Dr. Patel,15,11.95,11.95,5/23/2025,5/28/2025,1,Approved,,Blue Cross,,5/28/2025
+CLM000140,69,115,Augustine Pickett,9/1/2025,9/1/2025,99214,Office Visit - Level 4,Dr. Lee,185,159.16,159.16,9/2/2025,9/7/2025,1,Approved,,Medicare,,9/7/2025
+CLM000141,70,116,Kathleen Gaff,7/23/2025,7/23/2025,99215,Office Visit - Level 5,Dr. Smith,220,176.62,176.62,7/26/2025,7/31/2025,1,Approved,,Aetna,,7/31/2025
+CLM000142,70,117,Kathleen Gaff,11/30/2025,11/30/2025,84439,TSH Test,Dr. Lee,30,26.72,26.72,12/3/2025,12/6/2025,1,Approved,,Aetna,,12/6/2025
+CLM000143,71,118,Jacquelyn Gillespie,6/1/2025,6/1/2025,94640,Nebulizer Treatment,Dr. Johnson,45,39.11,39.11,6/2/2025,6/5/2025,1,Approved,,No Insurance,,6/5/2025
+CLM000144,72,119,Logan Moon,7/28/2025,7/28/2025,99214,Office Visit - Level 4,Dr. Patel,185,129.9,0,7/29/2025,8/6/2025,1,Denied,CO-16: Service included in another,Medicaid,8/11/2025,
+CLM000145,72,119,Logan Moon,7/28/2025,7/28/2025,99214,Office Visit - Level 4,Dr. Patel,185,129.9,129.9,7/30/2025,8/5/2025,2,Approved,,Medicaid,,8/5/2025
+CLM000146,72,120,Logan Moon,12/22/2025,12/22/2025,83036,HbA1c Test,Dr. Smith,25,22.15,0,12/24/2025,12/28/2025,1,Denied,CO-97: Preventive not covered,Medicaid,1/2/2026,
+CLM000147,72,120,Logan Moon,12/22/2025,12/22/2025,83036,HbA1c Test,Dr. Smith,25,22.15,22.15,12/24/2025,1/3/2026,2,Approved,,Medicaid,,1/3/2026
+CLM000148,73,121,Marianne Webster,7/22/2025,7/22/2025,76819,Fetal Biophysical Profile,Dr. Johnson,180,147.38,147.38,7/24/2025,7/31/2025,1,Approved,,UnitedHealth,,7/31/2025
+CLM000149,74,122,Stephanie Madera,10/16/2025,10/16/2025,59400,OB Global Care,Dr. Smith,1200,870.45,870.45,10/17/2025,10/22/2025,1,Approved,,Medicare,,10/22/2025
+CLM000150,75,123,Thomas Sanchez,8/3/2025,8/3/2025,99213,Office Visit - Level 3,NP Lee,120,96.46,96.46,8/6/2025,8/15/2025,1,Approved,,Medicaid,,8/15/2025
+CLM000151,75,124,Thomas Sanchez,3/30/2025,3/30/2025,76819,Fetal Biophysical Profile,Dr. Lee,180,133.12,133.12,4/1/2025,4/8/2025,1,Approved,,Medicaid,,4/8/2025
+CLM000152,76,125,Verna Barbour,3/14/2025,3/14/2025,81001,Urinalysis,NP Lee,15,13.09,0,3/15/2025,3/20/2025,1,Denied,PR-96: Claim lacks information,Blue Cross,3/25/2025,
+CLM000153,76,125,Verna Barbour,3/14/2025,3/14/2025,81001,Urinalysis,NP Lee,15,13.09,13.09,3/15/2025,3/20/2025,2,Approved,,Blue Cross,,3/20/2025
+CLM000154,77,126,James Hubbard,8/7/2025,8/7/2025,94640,Nebulizer Treatment,Dr. Smith,45,41.4,41.4,8/9/2025,8/14/2025,1,Approved,,Aetna,,8/14/2025
+CLM000155,78,127,Richard Colman,5/15/2025,5/15/2025,77080,DEXA Scan,Dr. Lee,150,133.77,133.77,5/17/2025,5/27/2025,1,Approved,,Aetna,,5/27/2025
+CLM000156,79,128,Stanley Herrera,3/12/2025,3/12/2025,76819,Fetal Biophysical Profile,NP Lee,180,152.32,152.32,3/13/2025,3/23/2025,1,Approved,,Medicaid,,3/23/2025
+CLM000157,80,129,Adella Boggs,8/16/2025,8/16/2025,83036,HbA1c Test,Dr. Johnson,25,23.42,23.42,8/18/2025,8/22/2025,1,Approved,,Medicare,,8/22/2025
+CLM000158,80,130,Adella Boggs,12/10/2025,12/10/2025,99203,New Patient - Level 3,Dr. Johnson,170,156.68,156.68,12/11/2025,12/18/2025,1,Approved,,Medicare,,12/18/2025
+CLM000159,81,131,Mark Kaua,6/29/2025,6/29/2025,93000,EKG with Interpretation,Dr. Smith,75,65.2,0,6/30/2025,7/6/2025,1,Denied,CO-97: Service included in another,Aetna,7/11/2025,
+CLM000160,81,131,Mark Kaua,6/29/2025,6/29/2025,93000,EKG with Interpretation,Dr. Smith,75,65.2,65.2,7/1/2025,7/5/2025,2,Approved,,Aetna,,7/5/2025
+CLM000161,81,132,Mark Kaua,8/3/2025,8/3/2025,90471,Flu Vaccine Admin,Dr. Smith,25,19.72,0,8/5/2025,8/8/2025,1,Denied,OA-23: Preventive not covered,Aetna,8/13/2025,
+CLM000162,81,132,Mark Kaua,8/3/2025,8/3/2025,90471,Flu Vaccine Admin,Dr. Smith,25,19.72,0,8/5/2025,8/10/2025,2,Denied,CO-97: Service included in another,Aetna,8/15/2025,
+CLM000163,81,132,Mark Kaua,8/3/2025,8/3/2025,90471,Flu Vaccine Admin,Dr. Smith,25,19.72,19.72,8/4/2025,8/11/2025,3,Approved,,Aetna,,8/11/2025
+CLM000164,82,133,Marla Gorton,2/17/2025,2/17/2025,11981,Contraceptive Implant Insert,Dr. Lee,450,425.48,0,2/18/2025,2/28/2025,1,Denied,CO-97: Charge exceeds fee schedule,Blue Cross,3/5/2025,
+CLM000165,82,133,Marla Gorton,2/17/2025,2/17/2025,11981,Contraceptive Implant Insert,Dr. Lee,450,425.48,425.48,2/18/2025,2/24/2025,2,Approved,,Blue Cross,,2/24/2025
+CLM000166,82,134,Marla Gorton,9/25/2025,9/25/2025,99215,Office Visit - Level 5,Dr. Smith,220,192.53,192.53,9/27/2025,10/5/2025,1,Approved,,Blue Cross,,10/5/2025
+CLM000167,83,135,John Gilley,3/9/2025,3/9/2025,81001,Urinalysis,Dr. Johnson,15,10.65,10.65,3/12/2025,3/22/2025,1,Approved,,Medicare,,3/22/2025
+CLM000168,84,136,Frank Robinson,8/16/2025,8/16/2025,99214,Office Visit - Level 4,Dr. Lee,185,160,160,8/17/2025,8/22/2025,1,Approved,,Aetna,,8/22/2025
+CLM000169,84,137,Frank Robinson,8/2/2025,8/2/2025,81001,Urinalysis,Dr. Smith,15,13.77,0,8/3/2025,8/6/2025,1,Denied,CO-97: Non-covered service,Aetna,8/11/2025,
+CLM000170,84,137,Frank Robinson,8/2/2025,8/2/2025,81001,Urinalysis,Dr. Smith,15,13.77,13.77,8/3/2025,8/13/2025,2,Approved,,Aetna,,8/13/2025
+CLM000171,85,138,Marty Neumann,8/8/2025,8/8/2025,99396,Periodic GYN Exam,Dr. Smith,145,115.28,115.28,8/11/2025,8/18/2025,1,Approved,,No Insurance,,8/18/2025
+CLM000172,86,139,Miguel Nguyen,9/28/2025,9/28/2025,99214,Office Visit - Level 4,Dr. Lee,185,161.73,161.73,10/1/2025,10/10/2025,1,Approved,,No Insurance,,10/10/2025
+CLM000173,86,140,Miguel Nguyen,3/17/2025,3/17/2025,99215,Office Visit - Level 5,Dr. Smith,220,176.4,176.4,3/19/2025,3/26/2025,1,Approved,,No Insurance,,3/26/2025
+CLM000174,87,141,Alan Platt,7/20/2025,7/20/2025,99215,Office Visit - Level 5,Dr. Patel,220,184.38,184.38,7/22/2025,7/26/2025,1,Approved,,Aetna,,7/26/2025
+CLM000175,87,142,Alan Platt,5/7/2025,5/7/2025,99214,Office Visit - Level 4,Dr. Patel,185,171.74,0,5/8/2025,5/16/2025,1,Denied,OA-23: Claim lacks information,Aetna,5/21/2025,
+CLM000176,87,142,Alan Platt,5/7/2025,5/7/2025,99214,Office Visit - Level 4,Dr. Patel,185,171.74,171.74,5/8/2025,5/13/2025,2,Approved,,Aetna,,5/13/2025
+CLM000177,88,143,Shelly Wright,10/23/2025,10/23/2025,99215,Office Visit - Level 5,Dr. Johnson,220,198.34,198.34,10/24/2025,10/29/2025,1,Approved,,UnitedHealth,,10/29/2025
+CLM000178,88,144,Shelly Wright,7/13/2025,7/13/2025,11981,Contraceptive Implant Insert,Dr. Patel,450,357.01,357.01,7/14/2025,7/18/2025,1,Approved,,UnitedHealth,,7/18/2025
+CLM000179,89,145,Shirley Black,4/2/2025,4/2/2025,11981,Contraceptive Implant Insert,Dr. Lee,450,412.17,412.17,4/3/2025,4/11/2025,1,Approved,,No Insurance,,4/11/2025
+CLM000180,89,146,Shirley Black,8/4/2025,8/4/2025,81001,Urinalysis,Dr. Lee,15,13.76,13.76,8/5/2025,8/15/2025,1,Approved,,No Insurance,,8/15/2025
+CLM000181,89,147,Shirley Black,5/18/2025,5/18/2025,93000,EKG with Interpretation,NP Lee,75,64.33,64.33,5/21/2025,5/25/2025,1,Approved,,No Insurance,,5/25/2025
+CLM000182,90,148,Connie Taylor,8/23/2025,8/23/2025,99215,Office Visit - Level 5,Dr. Smith,220,187.69,187.69,8/24/2025,8/30/2025,1,Approved,,No Insurance,,8/30/2025
+CLM000183,90,149,Connie Taylor,7/15/2025,7/15/2025,84153,PSA Screening,Dr. Johnson,40,37.18,0,7/16/2025,7/20/2025,1,Denied,CO-97: Claim lacks information,No Insurance,7/25/2025,
+CLM000184,90,149,Connie Taylor,7/15/2025,7/15/2025,84153,PSA Screening,Dr. Johnson,40,37.18,37.18,7/16/2025,7/25/2025,2,Approved,,No Insurance,,7/25/2025
+CLM000185,90,150,Connie Taylor,6/1/2025,6/1/2025,83036,HbA1c Test,Dr. Johnson,25,22.45,22.45,6/2/2025,6/6/2025,1,Approved,,No Insurance,,6/6/2025
+CLM000186,91,151,Robert Vanfleet,7/2/2025,7/2/2025,11981,Contraceptive Implant Insert,Dr. Smith,450,358.53,358.53,7/3/2025,7/13/2025,1,Approved,,No Insurance,,7/13/2025
+CLM000187,92,152,John Wideman,2/8/2025,2/8/2025,99215,Office Visit - Level 5,Dr. Patel,220,198.97,198.97,2/10/2025,2/15/2025,1,Approved,,Medicaid,,2/15/2025
+CLM000188,92,153,John Wideman,9/21/2025,9/21/2025,99214,Office Visit - Level 4,Dr. Smith,185,151.2,151.2,9/24/2025,9/27/2025,1,Approved,,Medicaid,,9/27/2025
+CLM000189,93,154,Denise Bryson,9/27/2025,9/27/2025,59400,OB Global Care,Dr. Johnson,1200,972.75,972.75,9/28/2025,10/3/2025,1,Approved,,No Insurance,,10/3/2025
+CLM000190,93,155,Denise Bryson,9/3/2025,9/3/2025,83036,HbA1c Test,NP Lee,25,23.59,23.59,9/6/2025,9/12/2025,1,Approved,,No Insurance,,9/12/2025
+CLM000191,93,156,Denise Bryson,1/23/2026,1/23/2026,83036,HbA1c Test,Dr. Smith,25,21.87,21.87,1/24/2026,1/30/2026,1,Approved,,No Insurance,,1/30/2026
+CLM000192,94,157,Wayne Priebe,3/31/2025,3/31/2025,99213,Office Visit - Level 3,NP Lee,120,89.61,89.61,4/1/2025,4/6/2025,1,Approved,,Medicare,,4/6/2025
+CLM000193,94,158,Wayne Priebe,4/28/2025,4/28/2025,83036,HbA1c Test,Dr. Patel,25,19.97,0,4/30/2025,5/9/2025,1,Denied,OA-23: Duplicate service,Medicare,5/14/2025,
+CLM000194,94,158,Wayne Priebe,4/28/2025,4/28/2025,83036,HbA1c Test,Dr. Patel,25,19.97,19.97,4/30/2025,5/6/2025,2,Approved,,Medicare,,5/6/2025
+CLM000195,95,159,Darlene Weber,10/15/2025,10/15/2025,84439,TSH Test,Dr. Johnson,30,24.2,0,10/18/2025,10/24/2025,1,Denied,OA-23: Claim lacks information,Aetna,10/29/2025,
+CLM000196,95,159,Darlene Weber,10/15/2025,10/15/2025,84439,TSH Test,Dr. Johnson,30,24.2,24.2,10/18/2025,10/25/2025,2,Approved,,Aetna,,10/25/2025
+CLM000197,95,160,Darlene Weber,11/19/2025,11/19/2025,83036,HbA1c Test,NP Lee,25,19.26,19.26,11/20/2025,11/24/2025,1,Approved,,Aetna,,11/24/2025
+CLM000198,96,161,Elmer Caro,2/25/2025,2/25/2025,99214,Office Visit - Level 4,Dr. Lee,185,152.34,0,2/26/2025,3/7/2025,1,Denied,CO-16: Duplicate service,UnitedHealth,3/12/2025,
+CLM000199,96,161,Elmer Caro,2/25/2025,2/25/2025,99214,Office Visit - Level 4,Dr. Lee,185,152.34,152.34,2/28/2025,3/10/2025,2,Approved,,UnitedHealth,,3/10/2025
+CLM000200,97,162,William White,7/12/2025,7/12/2025,99215,Office Visit - Level 5,NP Lee,220,154.66,154.66,7/13/2025,7/21/2025,1,Approved,,UnitedHealth,,7/21/2025
+CLM000201,98,163,Kimberly Henderson,9/9/2025,9/9/2025,99213,Office Visit - Level 3,Dr. Patel,120,101.64,0,9/11/2025,9/15/2025,1,Denied,OA-23: Service included in another,Medicaid,9/20/2025,
+CLM000202,98,163,Kimberly Henderson,9/9/2025,9/9/2025,99213,Office Visit - Level 3,Dr. Patel,120,101.64,101.64,9/12/2025,9/20/2025,2,Approved,,Medicaid,,9/20/2025
+CLM000203,98,164,Kimberly Henderson,11/23/2025,11/23/2025,99203,New Patient - Level 3,Dr. Lee,170,138.16,138.16,11/25/2025,12/3/2025,1,Approved,,Medicaid,,12/3/2025
+CLM000204,99,165,Christopher Berger,10/5/2025,10/5/2025,94640,Nebulizer Treatment,NP Lee,45,37.12,37.12,10/7/2025,10/13/2025,1,Approved,,Blue Cross,,10/13/2025
+CLM000205,99,166,Christopher Berger,7/8/2025,7/8/2025,76819,Fetal Biophysical Profile,NP Lee,180,136.27,136.27,7/11/2025,7/19/2025,1,Approved,,Blue Cross,,7/19/2025
+CLM000206,100,167,Michael Stephenson,7/23/2025,7/23/2025,84153,PSA Screening,NP Lee,40,32.1,0,7/25/2025,8/3/2025,1,Denied,PR-96: Non-covered service,Blue Cross,8/8/2025,
+CLM000207,100,167,Michael Stephenson,7/23/2025,7/23/2025,84153,PSA Screening,NP Lee,40,32.1,32.1,7/25/2025,7/30/2025,2,Approved,,Blue Cross,,7/30/2025
+CLM000208,101,168,Zachary Montalvan,5/22/2025,5/22/2025,99396,Periodic GYN Exam,Dr. Lee,145,106.65,106.65,5/24/2025,5/27/2025,1,Approved,,Medicare,,5/27/2025
+CLM000209,102,169,Aida Aasen,2/15/2025,2/15/2025,95810,Polysomnography,NP Lee,1200,1102.01,1102.01,2/17/2025,2/22/2025,1,Approved,,No Insurance,,2/22/2025
+CLM000210,103,170,David Devilbiss,7/8/2025,7/8/2025,95810,Polysomnography,Dr. Patel,1200,959.83,959.83,7/11/2025,7/16/2025,1,Approved,,No Insurance,,7/16/2025
+CLM000211,104,171,Cecilia Poland,4/16/2025,4/16/2025,93000,EKG with Interpretation,Dr. Lee,75,55.33,0,4/17/2025,4/21/2025,1,Denied,CO-16: Non-covered service,Aetna,4/26/2025,
+CLM000212,104,171,Cecilia Poland,4/16/2025,4/16/2025,93000,EKG with Interpretation,Dr. Lee,75,55.33,55.33,4/18/2025,4/23/2025,2,Approved,,Aetna,,4/23/2025
+CLM000213,104,172,Cecilia Poland,7/17/2025,7/17/2025,76819,Fetal Biophysical Profile,Dr. Johnson,180,138.19,138.19,7/19/2025,7/28/2025,1,Approved,,Aetna,,7/28/2025
+CLM000214,105,173,April Ruth,5/22/2025,5/22/2025,81001,Urinalysis,Dr. Smith,15,11.09,0,5/25/2025,6/1/2025,1,Denied,CO-45: Charge exceeds fee schedule,UnitedHealth,6/6/2025,
+CLM000215,105,173,April Ruth,5/22/2025,5/22/2025,81001,Urinalysis,Dr. Smith,15,11.09,11.09,5/24/2025,6/3/2025,2,Approved,,UnitedHealth,,6/3/2025
+CLM000216,105,174,April Ruth,7/17/2025,7/17/2025,93000,EKG with Interpretation,Dr. Patel,75,60.62,0,7/18/2025,7/28/2025,1,Denied,CO-97: Claim lacks information,UnitedHealth,8/2/2025,
+CLM000217,105,174,April Ruth,7/17/2025,7/17/2025,93000,EKG with Interpretation,Dr. Patel,75,60.62,60.62,7/19/2025,7/23/2025,2,Approved,,UnitedHealth,,7/23/2025
+CLM000218,106,175,Darren Sartwell,4/4/2025,4/4/2025,84153,PSA Screening,Dr. Johnson,40,28.67,28.67,4/6/2025,4/13/2025,1,Approved,,No Insurance,,4/13/2025
+CLM000219,106,176,Darren Sartwell,11/18/2025,11/18/2025,99203,New Patient - Level 3,NP Lee,170,125.01,125.01,11/20/2025,11/26/2025,1,Approved,,No Insurance,,11/26/2025
+CLM000220,107,177,William Butler,4/1/2025,4/1/2025,99213,Office Visit - Level 3,Dr. Smith,120,96.49,96.49,4/3/2025,4/8/2025,1,Approved,,Blue Cross,,4/8/2025
+CLM000221,108,178,Marilyn Haney,1/3/2025,1/3/2025,94640,Nebulizer Treatment,Dr. Smith,45,35.31,35.31,1/6/2025,1/15/2025,1,Approved,,Medicaid,,1/15/2025
+CLM000222,109,179,Kathryn Peltier,3/9/2025,3/9/2025,99214,Office Visit - Level 4,Dr. Johnson,185,157.79,157.79,3/12/2025,3/19/2025,1,Approved,,Blue Cross,,3/19/2025
+CLM000223,110,180,John King,1/5/2025,1/5/2025,93000,EKG with Interpretation,Dr. Johnson,75,58.9,58.9,1/8/2025,1/13/2025,1,Approved,,Aetna,,1/13/2025
+CLM000224,110,181,John King,7/1/2025,7/1/2025,99203,New Patient - Level 3,NP Lee,170,134.71,0,7/2/2025,7/5/2025,1,Denied,PR-96: Service included in another,Aetna,7/10/2025,
+CLM000225,110,181,John King,7/1/2025,7/1/2025,99203,New Patient - Level 3,NP Lee,170,134.71,0,7/3/2025,7/9/2025,2,Denied,CO-45: Service included in another,Aetna,7/14/2025,
+CLM000226,110,181,John King,7/1/2025,7/1/2025,99203,New Patient - Level 3,NP Lee,170,134.71,134.71,7/4/2025,7/10/2025,3,Approved,,Aetna,,7/10/2025
+CLM000227,111,182,Doretha Peeler,9/10/2025,9/10/2025,99215,Office Visit - Level 5,Dr. Johnson,220,204.06,0,9/13/2025,9/23/2025,1,Denied,CO-97: Preventive not covered,Blue Cross,9/28/2025,
+CLM000228,111,182,Doretha Peeler,9/10/2025,9/10/2025,99215,Office Visit - Level 5,Dr. Johnson,220,204.06,204.06,9/12/2025,9/20/2025,2,Approved,,Blue Cross,,9/20/2025
+CLM000229,111,183,Doretha Peeler,5/14/2025,5/14/2025,83036,HbA1c Test,Dr. Johnson,25,21.86,0,5/16/2025,5/22/2025,1,Denied,CO-97: Preventive not covered,Blue Cross,5/27/2025,
+CLM000230,111,183,Doretha Peeler,5/14/2025,5/14/2025,83036,HbA1c Test,Dr. Johnson,25,21.86,21.86,5/17/2025,5/23/2025,2,Approved,,Blue Cross,,5/23/2025
+CLM000231,112,184,Kenneth Misiak,5/20/2025,5/20/2025,76819,Fetal Biophysical Profile,Dr. Smith,180,162.6,162.6,5/23/2025,6/2/2025,1,Approved,,Medicare,,6/2/2025
+CLM000232,112,185,Kenneth Misiak,10/29/2025,10/29/2025,77080,DEXA Scan,Dr. Smith,150,138.4,138.4,10/30/2025,11/8/2025,1,Approved,,Medicare,,11/8/2025
+CLM000233,112,186,Kenneth Misiak,11/20/2025,11/20/2025,93000,EKG with Interpretation,Dr. Patel,75,66.57,66.57,11/21/2025,12/1/2025,1,Approved,,Medicare,,12/1/2025
+CLM000234,112,187,Kenneth Misiak,12/29/2025,12/29/2025,11981,Contraceptive Implant Insert,Dr. Lee,450,367.05,0,1/1/2026,1/8/2026,1,Denied,CO-16: Non-covered service,Medicare,1/13/2026,
+CLM000235,112,187,Kenneth Misiak,12/29/2025,12/29/2025,11981,Contraceptive Implant Insert,Dr. Lee,450,367.05,367.05,12/31/2025,1/6/2026,2,Approved,,Medicare,,1/6/2026
+CLM000236,113,188,Henry Wynn,4/25/2025,4/25/2025,76819,Fetal Biophysical Profile,Dr. Lee,180,161.61,161.61,4/26/2025,5/4/2025,1,Approved,,UnitedHealth,,5/4/2025
+CLM000237,114,189,Patricia Rosen,6/24/2025,6/24/2025,99213,Office Visit - Level 3,NP Lee,120,109.43,109.43,6/25/2025,7/1/2025,1,Approved,,No Insurance,,7/1/2025
+CLM000238,114,190,Patricia Rosen,5/24/2025,5/24/2025,84153,PSA Screening,NP Lee,40,34.33,34.33,5/27/2025,6/6/2025,1,Approved,,No Insurance,,6/6/2025
+CLM000239,115,191,David Dewing,3/5/2025,3/5/2025,95810,Polysomnography,Dr. Patel,1200,1008.56,1008.56,3/7/2025,3/17/2025,1,Approved,,Blue Cross,,3/17/2025
+CLM000240,115,192,David Dewing,12/4/2025,12/4/2025,99396,Periodic GYN Exam,NP Lee,145,137.22,137.22,12/7/2025,12/13/2025,1,Approved,,Blue Cross,,12/13/2025
+CLM000241,115,193,David Dewing,9/8/2025,9/8/2025,84153,PSA Screening,Dr. Smith,40,36.24,36.24,9/11/2025,9/15/2025,1,Approved,,Blue Cross,,9/15/2025
+CLM000242,116,194,Richard Theis,6/30/2025,6/30/2025,77080,DEXA Scan,Dr. Johnson,150,116.09,116.09,7/1/2025,7/8/2025,1,Approved,,No Insurance,,7/8/2025
+CLM000243,117,195,Antwan Moll,2/22/2025,2/22/2025,59400,OB Global Care,NP Lee,1200,914.47,914.47,2/25/2025,2/28/2025,1,Approved,,UnitedHealth,,2/28/2025
+CLM000244,117,196,Antwan Moll,8/14/2025,8/14/2025,99213,Office Visit - Level 3,Dr. Smith,120,92.95,92.95,8/16/2025,8/19/2025,1,Approved,,UnitedHealth,,8/19/2025
+CLM000245,118,197,Efren White,3/24/2025,3/24/2025,90471,Flu Vaccine Admin,Dr. Smith,25,17.68,17.68,3/26/2025,3/30/2025,1,Approved,,Medicaid,,3/30/2025
+CLM000246,119,198,Elizabeth Dykstra,2/17/2025,2/17/2025,94640,Nebulizer Treatment,Dr. Johnson,45,35.65,35.65,2/18/2025,2/28/2025,1,Approved,,Medicaid,,2/28/2025
+CLM000247,119,199,Elizabeth Dykstra,5/11/2025,5/11/2025,84439,TSH Test,NP Lee,30,25.69,25.69,5/14/2025,5/24/2025,1,Approved,,Medicaid,,5/24/2025
+CLM000248,120,200,Mary Bowden,4/9/2025,4/9/2025,11981,Contraceptive Implant Insert,NP Lee,450,400.33,400.33,4/11/2025,4/21/2025,1,Approved,,UnitedHealth,,4/21/2025
+CLM000249,120,201,Mary Bowden,4/7/2025,4/7/2025,59400,OB Global Care,Dr. Patel,1200,922.78,922.78,4/9/2025,4/16/2025,1,Approved,,UnitedHealth,,4/16/2025
+CLM000250,120,202,Mary Bowden,4/20/2025,4/20/2025,90471,Flu Vaccine Admin,NP Lee,25,18.52,18.52,4/21/2025,4/25/2025,1,Approved,,UnitedHealth,,4/25/2025
+CLM000251,121,203,Albert Olmstead,6/4/2025,6/4/2025,99215,Office Visit - Level 5,Dr. Lee,220,156.88,156.88,6/6/2025,6/14/2025,1,Approved,,UnitedHealth,,6/14/2025
+CLM000252,121,204,Albert Olmstead,5/3/2025,5/3/2025,84439,TSH Test,Dr. Patel,30,22.06,0,5/5/2025,5/8/2025,1,Denied,CO-97: Non-covered service,UnitedHealth,5/13/2025,
+CLM000253,121,204,Albert Olmstead,5/3/2025,5/3/2025,84439,TSH Test,Dr. Patel,30,22.06,22.06,5/6/2025,5/14/2025,2,Approved,,UnitedHealth,,5/14/2025
+CLM000254,122,205,Deborah Wms,10/18/2025,10/18/2025,99213,Office Visit - Level 3,Dr. Patel,120,95.87,95.87,10/19/2025,10/26/2025,1,Approved,,Aetna,,10/26/2025
+CLM000255,122,206,Deborah Wms,8/9/2025,8/9/2025,94640,Nebulizer Treatment,NP Lee,45,35.15,35.15,8/10/2025,8/13/2025,1,Approved,,Aetna,,8/13/2025
+CLM000256,123,207,James Rice,7/3/2025,7/3/2025,81001,Urinalysis,NP Lee,15,13.21,13.21,7/5/2025,7/9/2025,1,Approved,,Medicare,,7/9/2025
+CLM000257,124,208,Leslie Ryder,7/7/2025,7/7/2025,94640,Nebulizer Treatment,Dr. Lee,45,41.93,41.93,7/8/2025,7/13/2025,1,Approved,,No Insurance,,7/13/2025
+CLM000258,124,209,Leslie Ryder,10/29/2025,10/29/2025,95810,Polysomnography,NP Lee,1200,1122.04,1122.04,10/31/2025,11/8/2025,1,Approved,,No Insurance,,11/8/2025
+CLM000259,125,210,Katherine Davis,6/15/2025,6/15/2025,11981,Contraceptive Implant Insert,NP Lee,450,353.04,353.04,6/16/2025,6/26/2025,1,Approved,,Blue Cross,,6/26/2025
+CLM000260,126,211,Gloria Lucena,9/21/2025,9/21/2025,90471,Flu Vaccine Admin,Dr. Smith,25,20,20,9/23/2025,10/2/2025,1,Approved,,Aetna,,10/2/2025
+CLM000261,127,212,Sean Schroeder,3/17/2025,3/17/2025,83036,HbA1c Test,Dr. Lee,25,21.84,21.84,3/18/2025,3/24/2025,1,Approved,,Blue Cross,,3/24/2025
+CLM000262,127,213,Sean Schroeder,10/25/2025,10/25/2025,77080,DEXA Scan,Dr. Smith,150,121.82,121.82,10/27/2025,11/2/2025,1,Approved,,Blue Cross,,11/2/2025
+CLM000263,127,214,Sean Schroeder,8/26/2025,8/26/2025,84153,PSA Screening,Dr. Smith,40,30.39,30.39,8/29/2025,9/1/2025,1,Approved,,Blue Cross,,9/1/2025
+CLM000264,128,215,Jerry Butterfield,1/1/2025,1/1/2025,93000,EKG with Interpretation,Dr. Patel,75,53.48,0,1/2/2025,1/12/2025,1,Denied,CO-16: Claim lacks information,Medicaid,1/17/2025,
+CLM000265,128,215,Jerry Butterfield,1/1/2025,1/1/2025,93000,EKG with Interpretation,Dr. Patel,75,53.48,53.48,1/2/2025,1/8/2025,2,Approved,,Medicaid,,1/8/2025
+CLM000266,128,216,Jerry Butterfield,11/27/2025,11/27/2025,93000,EKG with Interpretation,Dr. Lee,75,70.31,0,11/28/2025,12/6/2025,1,Denied,CO-97: Non-covered service,Medicaid,12/11/2025,
+CLM000267,128,216,Jerry Butterfield,11/27/2025,11/27/2025,93000,EKG with Interpretation,Dr. Lee,75,70.31,70.31,11/30/2025,12/9/2025,2,Approved,,Medicaid,,12/9/2025
+CLM000268,129,217,Bruce Wright,10/27/2025,10/27/2025,90471,Flu Vaccine Admin,Dr. Johnson,25,17.62,17.62,10/29/2025,11/1/2025,1,Approved,,Blue Cross,,11/1/2025
+CLM000269,130,218,Anna Hoffman,3/24/2025,3/24/2025,90834,Psychotherapy 45 min,NP Lee,130,112.76,112.76,3/27/2025,3/31/2025,1,Approved,,Medicare,,3/31/2025
+CLM000270,130,219,Anna Hoffman,11/27/2025,11/27/2025,93000,EKG with Interpretation,Dr. Johnson,75,53.25,53.25,11/28/2025,12/4/2025,1,Approved,,Medicare,,12/4/2025
+CLM000271,131,220,Sara Foster,1/19/2025,1/19/2025,94640,Nebulizer Treatment,Dr. Patel,45,38.06,38.06,1/22/2025,1/26/2025,1,Approved,,Medicaid,,1/26/2025
+CLM000272,132,221,Sonia Block,10/22/2025,10/22/2025,90471,Flu Vaccine Admin,Dr. Patel,25,21.13,21.13,10/23/2025,11/1/2025,1,Approved,,Medicare,,11/1/2025
+CLM000273,132,222,Sonia Block,12/24/2025,12/24/2025,90471,Flu Vaccine Admin,Dr. Lee,25,18.83,18.83,12/27/2025,1/3/2026,1,Approved,,Medicare,,1/3/2026
+CLM000274,132,223,Sonia Block,4/16/2026,4/16/2026,99214,Office Visit - Level 4,Dr. Johnson,185,141.79,141.79,4/18/2026,4/23/2026,1,Approved,,Medicare,,4/23/2026
+CLM000275,133,224,Jeff Ray,4/22/2025,4/22/2025,90471,Flu Vaccine Admin,Dr. Smith,25,22.72,22.72,4/24/2025,5/2/2025,1,Approved,,Medicare,,5/2/2025
+CLM000276,134,225,Leonard Royer,10/22/2025,10/22/2025,90471,Flu Vaccine Admin,Dr. Johnson,25,18.72,0,10/24/2025,10/28/2025,1,Denied,CO-97: Service included in another,Medicare,11/2/2025,
+CLM000277,134,225,Leonard Royer,10/22/2025,10/22/2025,90471,Flu Vaccine Admin,Dr. Johnson,25,18.72,18.72,10/24/2025,10/27/2025,2,Approved,,Medicare,,10/27/2025
+CLM000278,134,226,Leonard Royer,11/5/2025,11/5/2025,11981,Contraceptive Implant Insert,Dr. Smith,450,365.12,0,11/8/2025,11/17/2025,1,Denied,CO-45: Charge exceeds fee schedule,Medicare,11/22/2025,
+CLM000279,134,226,Leonard Royer,11/5/2025,11/5/2025,11981,Contraceptive Implant Insert,Dr. Smith,450,365.12,0,11/6/2025,11/9/2025,2,Denied,PR-96: Claim lacks information,Medicare,11/14/2025,
+CLM000280,134,226,Leonard Royer,11/5/2025,11/5/2025,11981,Contraceptive Implant Insert,Dr. Smith,450,365.12,365.12,11/8/2025,11/14/2025,3,Approved,,Medicare,,11/14/2025
+CLM000281,134,227,Leonard Royer,8/4/2025,8/4/2025,99203,New Patient - Level 3,NP Lee,170,127.51,127.51,8/7/2025,8/14/2025,1,Approved,,Medicare,,8/14/2025
+CLM000282,135,228,Kimberly Macmillan,10/22/2025,10/22/2025,94640,Nebulizer Treatment,NP Lee,45,40.87,40.87,10/25/2025,11/1/2025,1,Approved,,Medicaid,,11/1/2025
+CLM000283,136,229,Karen Walquist,4/21/2025,4/21/2025,90471,Flu Vaccine Admin,Dr. Johnson,25,19.76,19.76,4/24/2025,4/30/2025,1,Approved,,No Insurance,,4/30/2025
+CLM000284,137,230,Socorro Piccinini,9/7/2025,9/7/2025,95810,Polysomnography,Dr. Johnson,1200,1010.05,0,9/9/2025,9/15/2025,1,Denied,OA-23: Claim lacks information,UnitedHealth,9/20/2025,
+CLM000285,137,230,Socorro Piccinini,9/7/2025,9/7/2025,95810,Polysomnography,Dr. Johnson,1200,1010.05,1010.05,9/9/2025,9/12/2025,2,Approved,,UnitedHealth,,9/12/2025
+CLM000286,137,231,Socorro Piccinini,3/13/2025,3/13/2025,83036,HbA1c Test,Dr. Johnson,25,18.85,18.85,3/15/2025,3/21/2025,1,Approved,,UnitedHealth,,3/21/2025
+CLM000287,138,232,Tammy Price,2/22/2025,2/22/2025,99215,Office Visit - Level 5,Dr. Lee,220,181.48,181.48,2/25/2025,3/5/2025,1,Approved,,Aetna,,3/5/2025
+CLM000288,139,233,Jacqueline Green,10/8/2025,10/8/2025,99396,Periodic GYN Exam,NP Lee,145,118.1,118.1,10/9/2025,10/19/2025,1,Approved,,Medicaid,,10/19/2025
+CLM000289,139,234,Jacqueline Green,11/17/2025,11/17/2025,99215,Office Visit - Level 5,Dr. Johnson,220,180.41,180.41,11/20/2025,11/26/2025,1,Approved,,Medicaid,,11/26/2025
+CLM000290,139,235,Jacqueline Green,9/24/2025,9/24/2025,59400,OB Global Care,Dr. Lee,1200,863.3,863.3,9/25/2025,9/28/2025,1,Approved,,Medicaid,,9/28/2025
+CLM000291,140,236,Avis Barron,5/3/2025,5/3/2025,90471,Flu Vaccine Admin,Dr. Smith,25,21.37,0,5/5/2025,5/8/2025,1,Denied,CO-97: Non-covered service,Blue Cross,5/13/2025,
+CLM000292,140,236,Avis Barron,5/3/2025,5/3/2025,90471,Flu Vaccine Admin,Dr. Smith,25,21.37,21.37,5/5/2025,5/10/2025,2,Approved,,Blue Cross,,5/10/2025
+CLM000293,141,237,Sharon Johnson,1/5/2025,1/5/2025,99215,Office Visit - Level 5,Dr. Smith,220,159.35,159.35,1/8/2025,1/14/2025,1,Approved,,Aetna,,1/14/2025
+CLM000294,141,238,Sharon Johnson,3/9/2025,3/9/2025,99215,Office Visit - Level 5,Dr. Patel,220,207.4,207.4,3/11/2025,3/15/2025,1,Approved,,Aetna,,3/15/2025
+CLM000295,142,239,Jason Klebanow,6/9/2025,6/9/2025,84153,PSA Screening,NP Lee,40,30.8,30.8,6/11/2025,6/14/2025,1,Approved,,Medicare,,6/14/2025
+CLM000296,143,240,Joyce Cooper,9/1/2025,9/1/2025,99396,Periodic GYN Exam,Dr. Smith,145,134.07,134.07,9/3/2025,9/13/2025,1,Approved,,Medicaid,,9/13/2025
+CLM000297,143,241,Joyce Cooper,9/11/2025,9/11/2025,99396,Periodic GYN Exam,Dr. Smith,145,135.22,0,9/12/2025,9/16/2025,1,Denied,CO-97: Duplicate service,Medicaid,9/21/2025,
+CLM000298,143,241,Joyce Cooper,9/11/2025,9/11/2025,99396,Periodic GYN Exam,Dr. Smith,145,135.22,135.22,9/14/2025,9/17/2025,2,Approved,,Medicaid,,9/17/2025
+CLM000299,144,242,Jean Carter,10/6/2025,10/6/2025,84153,PSA Screening,NP Lee,40,36.8,0,10/7/2025,10/10/2025,1,Denied,CO-16: Claim lacks information,Aetna,10/15/2025,
+CLM000300,144,242,Jean Carter,10/6/2025,10/6/2025,84153,PSA Screening,NP Lee,40,36.8,36.8,10/9/2025,10/15/2025,2,Approved,,Aetna,,10/15/2025
+CLM000301,144,243,Jean Carter,9/20/2025,9/20/2025,11981,Contraceptive Implant Insert,Dr. Patel,450,366.22,0,9/23/2025,9/30/2025,1,Denied,CO-97: Claim lacks information,Aetna,10/5/2025,
+CLM000302,144,243,Jean Carter,9/20/2025,9/20/2025,11981,Contraceptive Implant Insert,Dr. Patel,450,366.22,366.22,9/23/2025,10/3/2025,2,Approved,,Aetna,,10/3/2025
+CLM000303,145,244,Alison Sanchez,3/8/2025,3/8/2025,99213,Office Visit - Level 3,Dr. Smith,120,85.9,85.9,3/9/2025,3/13/2025,1,Approved,,No Insurance,,3/13/2025
+CLM000304,146,245,James Strief,1/30/2025,1/30/2025,90471,Flu Vaccine Admin,Dr. Johnson,25,19.98,19.98,1/31/2025,2/10/2025,1,Approved,,UnitedHealth,,2/10/2025
+CLM000305,146,246,James Strief,5/20/2025,5/20/2025,11981,Contraceptive Implant Insert,NP Lee,450,363.65,363.65,5/21/2025,5/24/2025,1,Approved,,UnitedHealth,,5/24/2025
+CLM000306,147,247,Nannie Rivera,8/15/2025,8/15/2025,84439,TSH Test,Dr. Lee,30,25.33,25.33,8/16/2025,8/23/2025,1,Approved,,Medicaid,,8/23/2025
+CLM000307,147,248,Nannie Rivera,9/29/2025,9/29/2025,59400,OB Global Care,Dr. Johnson,1200,1052.97,1052.97,9/30/2025,10/7/2025,1,Approved,,Medicaid,,10/7/2025
+CLM000308,147,249,Nannie Rivera,12/8/2025,12/8/2025,81001,Urinalysis,Dr. Smith,15,10.59,10.59,12/9/2025,12/15/2025,1,Approved,,Medicaid,,12/15/2025
+CLM000309,147,250,Nannie Rivera,5/25/2025,5/25/2025,95810,Polysomnography,Dr. Smith,1200,1046.9,1046.9,5/28/2025,5/31/2025,1,Approved,,Medicaid,,5/31/2025
+CLM000310,148,251,Joel Dabrowski,1/29/2025,1/29/2025,84153,PSA Screening,Dr. Patel,40,36.74,0,1/31/2025,2/10/2025,1,Denied,CO-45: Duplicate service,Medicare,2/15/2025,
+CLM000311,148,251,Joel Dabrowski,1/29/2025,1/29/2025,84153,PSA Screening,Dr. Patel,40,36.74,36.74,2/1/2025,2/4/2025,2,Approved,,Medicare,,2/4/2025
+CLM000312,149,252,George Hammer,10/22/2025,10/22/2025,99215,Office Visit - Level 5,Dr. Lee,220,169.76,169.76,10/24/2025,11/3/2025,1,Approved,,Medicare,,11/3/2025
+CLM000313,149,253,George Hammer,6/19/2025,6/19/2025,76819,Fetal Biophysical Profile,Dr. Smith,180,162.93,162.93,6/21/2025,6/29/2025,1,Approved,,Medicare,,6/29/2025
+CLM000314,150,254,Christopher Kent,1/13/2025,1/13/2025,81001,Urinalysis,Dr. Lee,15,13.22,13.22,1/15/2025,1/23/2025,1,Approved,,Aetna,,1/23/2025
+CLM000315,151,255,Michael Wilson,4/18/2025,4/18/2025,59400,OB Global Care,NP Lee,1200,962.1,962.1,4/20/2025,4/30/2025,1,Approved,,Medicare,,4/30/2025
+CLM000316,152,256,Thomas Taylor,5/19/2025,5/19/2025,84439,TSH Test,Dr. Lee,30,28.38,28.38,5/20/2025,5/30/2025,1,Approved,,Blue Cross,,5/30/2025
+CLM000317,153,257,Harold Mercer,1/10/2025,1/10/2025,84439,TSH Test,NP Lee,30,26.07,26.07,1/12/2025,1/16/2025,1,Approved,,Medicare,,1/16/2025
+CLM000318,153,258,Harold Mercer,6/4/2025,6/4/2025,84153,PSA Screening,Dr. Patel,40,34.02,0,6/6/2025,6/14/2025,1,Denied,CO-97: Non-covered service,Medicare,6/19/2025,
+CLM000319,153,258,Harold Mercer,6/4/2025,6/4/2025,84153,PSA Screening,Dr. Patel,40,34.02,34.02,6/6/2025,6/11/2025,2,Approved,,Medicare,,6/11/2025
+CLM000320,154,259,Shaneka Blazejewski,4/14/2025,4/14/2025,99396,Periodic GYN Exam,Dr. Smith,145,133.75,133.75,4/17/2025,4/22/2025,1,Approved,,Medicaid,,4/22/2025
+CLM000321,154,260,Shaneka Blazejewski,9/3/2025,9/3/2025,99396,Periodic GYN Exam,Dr. Johnson,145,123.21,123.21,9/6/2025,9/11/2025,1,Approved,,Medicaid,,9/11/2025
+CLM000322,155,261,James Korbal,9/2/2025,9/2/2025,11981,Contraceptive Implant Insert,Dr. Smith,450,410.75,410.75,9/3/2025,9/12/2025,1,Approved,,UnitedHealth,,9/12/2025
+CLM000323,156,262,Marcus Faycurry,8/7/2025,8/7/2025,99213,Office Visit - Level 3,Dr. Lee,120,86.45,86.45,8/8/2025,8/11/2025,1,Approved,,Medicare,,8/11/2025
+CLM000324,156,263,Marcus Faycurry,10/18/2025,10/18/2025,99213,Office Visit - Level 3,Dr. Patel,120,99.59,99.59,10/20/2025,10/25/2025,1,Approved,,Medicare,,10/25/2025
+CLM000325,156,264,Marcus Faycurry,12/2/2025,12/2/2025,81001,Urinalysis,Dr. Lee,15,13.27,13.27,12/4/2025,12/14/2025,1,Approved,,Medicare,,12/14/2025
+CLM000326,157,265,Joel Hernandez,4/14/2025,4/14/2025,95810,Polysomnography,Dr. Smith,1200,875.08,875.08,4/16/2025,4/25/2025,1,Approved,,Medicare,,4/25/2025
+CLM000327,157,266,Joel Hernandez,12/10/2025,12/10/2025,76819,Fetal Biophysical Profile,Dr. Lee,180,149.54,149.54,12/11/2025,12/19/2025,1,Approved,,Medicare,,12/19/2025
+CLM000328,158,267,Larry Fleming,5/10/2025,5/10/2025,95810,Polysomnography,Dr. Patel,1200,1064.95,1064.95,5/11/2025,5/17/2025,1,Approved,,Blue Cross,,5/17/2025
+CLM000329,158,268,Larry Fleming,9/19/2025,9/19/2025,99214,Office Visit - Level 4,NP Lee,185,159.12,159.12,9/22/2025,9/28/2025,1,Approved,,Blue Cross,,9/28/2025
+CLM000330,159,269,Diane Garcia,4/1/2025,4/1/2025,84439,TSH Test,Dr. Johnson,30,26.37,0,4/4/2025,4/8/2025,1,Denied,PR-96: Charge exceeds fee schedule,Medicaid,4/13/2025,
+CLM000331,159,269,Diane Garcia,4/1/2025,4/1/2025,84439,TSH Test,Dr. Johnson,30,26.37,26.37,4/2/2025,4/9/2025,2,Approved,,Medicaid,,4/9/2025
+CLM000332,159,270,Diane Garcia,10/7/2025,10/7/2025,99203,New Patient - Level 3,Dr. Johnson,170,129.28,129.28,10/8/2025,10/12/2025,1,Approved,,Medicaid,,10/12/2025
+CLM000333,160,271,Marilyn Alcott,9/12/2025,9/12/2025,83036,HbA1c Test,Dr. Smith,25,23.45,23.45,9/13/2025,9/16/2025,1,Approved,,Medicare,,9/16/2025
+CLM000334,160,272,Marilyn Alcott,9/1/2025,9/1/2025,84153,PSA Screening,Dr. Patel,40,30.96,30.96,9/4/2025,9/8/2025,1,Approved,,Medicare,,9/8/2025
+CLM000335,161,273,Michael Schultz,9/3/2025,9/3/2025,77080,DEXA Scan,Dr. Lee,150,107.51,107.51,9/4/2025,9/13/2025,1,Approved,,UnitedHealth,,9/13/2025
+CLM000336,161,274,Michael Schultz,11/12/2025,11/12/2025,84153,PSA Screening,Dr. Smith,40,37.45,37.45,11/13/2025,11/20/2025,1,Approved,,UnitedHealth,,11/20/2025
+CLM000337,161,275,Michael Schultz,10/9/2025,10/9/2025,59400,OB Global Care,Dr. Smith,1200,942.95,942.95,10/11/2025,10/20/2025,1,Approved,,UnitedHealth,,10/20/2025
+CLM000338,162,276,Nelda Nunez,2/17/2025,2/17/2025,11981,Contraceptive Implant Insert,Dr. Smith,450,384.67,0,2/20/2025,2/23/2025,1,Denied,CO-97: Non-covered service,Blue Cross,2/28/2025,
+CLM000339,162,276,Nelda Nunez,2/17/2025,2/17/2025,11981,Contraceptive Implant Insert,Dr. Smith,450,384.67,384.67,2/18/2025,2/28/2025,2,Approved,,Blue Cross,,2/28/2025
+CLM000340,162,277,Nelda Nunez,5/13/2025,5/13/2025,11981,Contraceptive Implant Insert,Dr. Smith,450,350.96,350.96,5/16/2025,5/26/2025,1,Approved,,Blue Cross,,5/26/2025
+CLM000341,163,278,Steven Burell,6/14/2025,6/14/2025,90834,Psychotherapy 45 min,Dr. Johnson,130,118.99,118.99,6/17/2025,6/21/2025,1,Approved,,No Insurance,,6/21/2025
+CLM000342,163,279,Steven Burell,3/18/2025,3/18/2025,59400,OB Global Care,Dr. Smith,1200,966.81,966.81,3/20/2025,3/30/2025,1,Approved,,No Insurance,,3/30/2025
+CLM000343,163,280,Steven Burell,6/5/2025,6/5/2025,81001,Urinalysis,NP Lee,15,14.23,14.23,6/7/2025,6/11/2025,1,Approved,,No Insurance,,6/11/2025
+CLM000344,164,281,Nicole Studer,8/27/2025,8/27/2025,99396,Periodic GYN Exam,Dr. Lee,145,118.71,118.71,8/28/2025,9/3/2025,1,Approved,,Blue Cross,,9/3/2025
+CLM000345,164,282,Nicole Studer,8/30/2025,8/30/2025,83036,HbA1c Test,Dr. Johnson,25,22.03,22.03,8/31/2025,9/10/2025,1,Approved,,Blue Cross,,9/10/2025
+CLM000346,164,283,Nicole Studer,7/3/2025,7/3/2025,84439,TSH Test,NP Lee,30,23.85,23.85,7/6/2025,7/16/2025,1,Approved,,Blue Cross,,7/16/2025
+CLM000347,164,284,Nicole Studer,3/26/2026,3/26/2026,76819,Fetal Biophysical Profile,Dr. Smith,180,127.55,127.55,3/29/2026,4/8/2026,1,Approved,,Blue Cross,,4/8/2026
+CLM000348,165,285,Blanca Pugh,10/21/2025,10/21/2025,77080,DEXA Scan,NP Lee,150,113.12,113.12,10/22/2025,10/27/2025,1,Approved,,No Insurance,,10/27/2025
+CLM000349,165,286,Blanca Pugh,9/2/2025,9/2/2025,77080,DEXA Scan,Dr. Patel,150,127.25,127.25,9/3/2025,9/13/2025,1,Approved,,No Insurance,,9/13/2025
+CLM000350,165,287,Blanca Pugh,7/12/2025,7/12/2025,59400,OB Global Care,NP Lee,1200,860.73,860.73,7/14/2025,7/23/2025,1,Approved,,No Insurance,,7/23/2025
+CLM000351,166,288,Brandon Foust,10/14/2025,10/14/2025,84439,TSH Test,Dr. Smith,30,27.01,27.01,10/17/2025,10/20/2025,1,Approved,,Blue Cross,,10/20/2025
+CLM000352,167,289,Jerry Ross,1/9/2025,1/9/2025,77080,DEXA Scan,Dr. Patel,150,114.5,114.5,1/12/2025,1/22/2025,1,Approved,,Aetna,,1/22/2025
+CLM000353,168,290,Rose Marshall,10/7/2025,10/7/2025,84439,TSH Test,Dr. Lee,30,22.3,22.3,10/8/2025,10/11/2025,1,Approved,,UnitedHealth,,10/11/2025
+CLM000354,169,291,Roger Andrew,6/25/2025,6/25/2025,99214,Office Visit - Level 4,Dr. Lee,185,142.93,142.93,6/26/2025,7/1/2025,1,Approved,,Medicaid,,7/1/2025
+CLM000355,170,292,Miriam Munson,5/27/2025,5/27/2025,99215,Office Visit - Level 5,Dr. Johnson,220,207.27,207.27,5/29/2025,6/8/2025,1,Approved,,No Insurance,,6/8/2025
+CLM000356,170,293,Miriam Munson,5/30/2025,5/30/2025,95810,Polysomnography,Dr. Johnson,1200,914.71,914.71,6/2/2025,6/7/2025,1,Approved,,No Insurance,,6/7/2025
+CLM000357,171,294,Clinton Saad,1/28/2025,1/28/2025,90471,Flu Vaccine Admin,Dr. Smith,25,22.33,22.33,1/29/2025,2/4/2025,1,Approved,,No Insurance,,2/4/2025
+CLM000358,171,295,Clinton Saad,9/25/2025,9/25/2025,76819,Fetal Biophysical Profile,Dr. Smith,180,141.3,141.3,9/27/2025,10/3/2025,1,Approved,,No Insurance,,10/3/2025
+CLM000359,172,296,Sammy Mares,10/27/2025,10/27/2025,95810,Polysomnography,Dr. Smith,1200,1054.15,1054.15,10/28/2025,11/1/2025,1,Approved,,Blue Cross,,11/1/2025
+CLM000360,173,297,Susan Walker,1/30/2025,1/30/2025,90834,Psychotherapy 45 min,Dr. Patel,130,96.34,96.34,2/2/2025,2/5/2025,1,Approved,,Blue Cross,,2/5/2025
+CLM000361,173,298,Susan Walker,5/11/2025,5/11/2025,83036,HbA1c Test,Dr. Lee,25,20.24,20.24,5/14/2025,5/23/2025,1,Approved,,Blue Cross,,5/23/2025
+CLM000362,174,299,Daniel Taylor,4/13/2025,4/13/2025,76819,Fetal Biophysical Profile,Dr. Smith,180,126.92,126.92,4/16/2025,4/24/2025,1,Approved,,Blue Cross,,4/24/2025
+CLM000363,175,300,Roy Nichols,6/18/2025,6/18/2025,76819,Fetal Biophysical Profile,Dr. Lee,180,154.57,154.57,6/20/2025,6/23/2025,1,Approved,,UnitedHealth,,6/23/2025
+CLM000364,176,301,Lisa Fair,6/24/2025,6/24/2025,95810,Polysomnography,Dr. Smith,1200,923.67,923.67,6/26/2025,6/30/2025,1,Approved,,UnitedHealth,,6/30/2025
+CLM000365,176,302,Lisa Fair,9/2/2025,9/2/2025,99215,Office Visit - Level 5,Dr. Smith,220,157.58,157.58,9/5/2025,9/13/2025,1,Approved,,UnitedHealth,,9/13/2025
+CLM000366,177,303,Tiffany Ladage,9/25/2025,9/25/2025,59400,OB Global Care,Dr. Patel,1200,982.39,982.39,9/26/2025,10/1/2025,1,Approved,,Medicare,,10/1/2025
+CLM000367,178,304,James Wilbur,4/23/2025,4/23/2025,90834,Psychotherapy 45 min,Dr. Johnson,130,94.93,94.93,4/26/2025,5/1/2025,1,Approved,,Medicare,,5/1/2025
+CLM000368,178,305,James Wilbur,5/20/2025,5/20/2025,99215,Office Visit - Level 5,Dr. Smith,220,190.56,190.56,5/23/2025,5/31/2025,1,Approved,,Medicare,,5/31/2025
+CLM000369,179,306,Karla Johnson,9/1/2025,9/1/2025,99396,Periodic GYN Exam,NP Lee,145,121.7,121.7,9/4/2025,9/9/2025,1,Approved,,UnitedHealth,,9/9/2025
+CLM000370,180,307,Doris Smith,8/26/2025,8/26/2025,90834,Psychotherapy 45 min,Dr. Patel,130,109.92,109.92,8/27/2025,9/2/2025,1,Approved,,Medicaid,,9/2/2025
+CLM000371,180,308,Doris Smith,6/3/2025,6/3/2025,99213,Office Visit - Level 3,Dr. Johnson,120,90.07,90.07,6/6/2025,6/15/2025,1,Approved,,Medicaid,,6/15/2025
+CLM000372,181,309,William Jones,6/16/2025,6/16/2025,99203,New Patient - Level 3,Dr. Smith,170,119.48,119.48,6/17/2025,6/21/2025,1,Approved,,No Insurance,,6/21/2025
+CLM000373,181,310,William Jones,4/24/2025,4/24/2025,93000,EKG with Interpretation,NP Lee,75,62.34,62.34,4/27/2025,4/30/2025,1,Approved,,No Insurance,,4/30/2025
+CLM000374,182,311,James Rhoades,6/1/2025,6/1/2025,83036,HbA1c Test,NP Lee,25,19.4,19.4,6/3/2025,6/9/2025,1,Approved,,UnitedHealth,,6/9/2025
+CLM000375,183,312,Erika Robertson,1/21/2025,1/21/2025,11981,Contraceptive Implant Insert,Dr. Lee,450,411.82,411.82,1/22/2025,2/1/2025,1,Approved,,Medicare,,2/1/2025
+CLM000376,183,313,Erika Robertson,5/30/2025,5/30/2025,84439,TSH Test,Dr. Patel,30,24.59,24.59,5/31/2025,6/9/2025,1,Approved,,Medicare,,6/9/2025
+CLM000377,183,314,Erika Robertson,12/17/2025,12/17/2025,99396,Periodic GYN Exam,Dr. Smith,145,121.55,121.55,12/18/2025,12/23/2025,1,Approved,,Medicare,,12/23/2025
+CLM000378,183,315,Erika Robertson,12/26/2025,12/26/2025,99213,Office Visit - Level 3,Dr. Johnson,120,104.01,0,12/27/2025,12/31/2025,1,Denied,PR-96: Preventive not covered,Medicare,1/5/2026,
+CLM000379,183,315,Erika Robertson,12/26/2025,12/26/2025,99213,Office Visit - Level 3,Dr. Johnson,120,104.01,104.01,12/27/2025,1/1/2026,2,Approved,,Medicare,,1/1/2026
+CLM000380,184,316,Carmella Young,2/4/2025,2/4/2025,90834,Psychotherapy 45 min,NP Lee,130,99.03,99.03,2/7/2025,2/15/2025,1,Approved,,No Insurance,,2/15/2025
+CLM000381,184,317,Carmella Young,8/5/2025,8/5/2025,90471,Flu Vaccine Admin,Dr. Johnson,25,23.36,0,8/7/2025,8/10/2025,1,Denied,PR-96: Claim lacks information,No Insurance,8/15/2025,
+CLM000382,184,317,Carmella Young,8/5/2025,8/5/2025,90471,Flu Vaccine Admin,Dr. Johnson,25,23.36,23.36,8/7/2025,8/16/2025,2,Approved,,No Insurance,,8/16/2025
+CLM000383,185,318,Julia Stokes,2/9/2025,2/9/2025,83036,HbA1c Test,Dr. Lee,25,17.67,17.67,2/11/2025,2/20/2025,1,Approved,,UnitedHealth,,2/20/2025
+CLM000384,185,319,Julia Stokes,10/22/2025,10/22/2025,93000,EKG with Interpretation,Dr. Johnson,75,60.93,0,10/23/2025,10/28/2025,1,Denied,PR-96: Preventive not covered,UnitedHealth,11/2/2025,
+CLM000385,185,319,Julia Stokes,10/22/2025,10/22/2025,93000,EKG with Interpretation,Dr. Johnson,75,60.93,60.93,10/25/2025,11/3/2025,2,Approved,,UnitedHealth,,11/3/2025
+CLM000386,185,320,Julia Stokes,12/11/2025,12/11/2025,84153,PSA Screening,Dr. Lee,40,34.46,34.46,12/12/2025,12/18/2025,1,Approved,,UnitedHealth,,12/18/2025
+CLM000387,185,321,Julia Stokes,11/24/2025,11/24/2025,90471,Flu Vaccine Admin,Dr. Johnson,25,21.24,21.24,11/25/2025,12/4/2025,1,Approved,,UnitedHealth,,12/4/2025
+CLM000388,186,322,Mathew Maggard,7/9/2025,7/9/2025,90834,Psychotherapy 45 min,Dr. Johnson,130,110.49,110.49,7/12/2025,7/16/2025,1,Approved,,Aetna,,7/16/2025
+CLM000389,187,323,Stan Okoye,10/21/2025,10/21/2025,99396,Periodic GYN Exam,Dr. Patel,145,127.04,127.04,10/24/2025,10/27/2025,1,Approved,,Medicare,,10/27/2025
+CLM000390,187,324,Stan Okoye,10/2/2025,10/2/2025,94640,Nebulizer Treatment,Dr. Patel,45,35.66,35.66,10/4/2025,10/12/2025,1,Approved,,Medicare,,10/12/2025
+CLM000391,187,325,Stan Okoye,6/12/2025,6/12/2025,99215,Office Visit - Level 5,Dr. Patel,220,170.69,170.69,6/14/2025,6/21/2025,1,Approved,,Medicare,,6/21/2025
+CLM000392,188,326,Katherine Houston,8/16/2025,8/16/2025,93000,EKG with Interpretation,Dr. Smith,75,68.54,68.54,8/18/2025,8/27/2025,1,Approved,,Aetna,,8/27/2025
+CLM000393,188,327,Katherine Houston,4/27/2025,4/27/2025,81001,Urinalysis,Dr. Patel,15,13.34,0,4/30/2025,5/5/2025,1,Denied,PR-96: Service included in another,Aetna,5/10/2025,
+CLM000394,188,327,Katherine Houston,4/27/2025,4/27/2025,81001,Urinalysis,Dr. Patel,15,13.34,13.34,4/28/2025,5/8/2025,2,Approved,,Aetna,,5/8/2025
+CLM000395,189,328,Richard Viviano,8/26/2025,8/26/2025,99214,Office Visit - Level 4,Dr. Johnson,185,174.6,174.6,8/29/2025,9/2/2025,1,Approved,,Medicare,,9/2/2025
+CLM000396,189,329,Richard Viviano,12/6/2025,12/6/2025,94640,Nebulizer Treatment,Dr. Johnson,45,34.33,34.33,12/8/2025,12/15/2025,1,Approved,,Medicare,,12/15/2025
+CLM000397,190,330,Faustina Poplar,8/25/2025,8/25/2025,99396,Periodic GYN Exam,Dr. Johnson,145,123.05,123.05,8/27/2025,9/2/2025,1,Approved,,Blue Cross,,9/2/2025
+CLM000398,191,331,Warren Sanders,5/19/2025,5/19/2025,84439,TSH Test,Dr. Patel,30,25.25,25.25,5/21/2025,5/27/2025,1,Approved,,No Insurance,,5/27/2025
+CLM000399,191,332,Warren Sanders,4/6/2025,4/6/2025,99396,Periodic GYN Exam,Dr. Smith,145,131.43,131.43,4/8/2025,4/15/2025,1,Approved,,No Insurance,,4/15/2025
+CLM000400,192,333,Duane Jochum,6/25/2025,6/25/2025,81001,Urinalysis,Dr. Smith,15,11.49,11.49,6/28/2025,7/4/2025,1,Approved,,Medicaid,,7/4/2025
+CLM000401,192,334,Duane Jochum,10/19/2025,10/19/2025,99203,New Patient - Level 3,Dr. Lee,170,151.65,0,10/20/2025,10/27/2025,1,Denied,CO-45: Duplicate service,Medicaid,11/1/2025,
+CLM000402,192,334,Duane Jochum,10/19/2025,10/19/2025,99203,New Patient - Level 3,Dr. Lee,170,151.65,151.65,10/22/2025,10/30/2025,2,Approved,,Medicaid,,10/30/2025
+CLM000403,193,335,John Slagle,5/23/2025,5/23/2025,84439,TSH Test,NP Lee,30,26.34,26.34,5/24/2025,6/3/2025,1,Approved,,Blue Cross,,6/3/2025
+CLM000404,194,336,Emerson Lewis,2/24/2025,2/24/2025,84439,TSH Test,NP Lee,30,25.36,25.36,2/27/2025,3/6/2025,1,Approved,,Aetna,,3/6/2025
+CLM000405,195,337,Marsha Kauffman,6/9/2025,6/9/2025,95810,Polysomnography,Dr. Lee,1200,1031.58,1031.58,6/12/2025,6/20/2025,1,Approved,,Medicare,,6/20/2025
+CLM000406,195,338,Marsha Kauffman,4/19/2025,4/19/2025,95810,Polysomnography,Dr. Patel,1200,894.92,894.92,4/21/2025,4/29/2025,1,Approved,,Medicare,,4/29/2025
+CLM000407,196,339,Billy Bennerson,7/24/2025,7/24/2025,77080,DEXA Scan,NP Lee,150,114.21,114.21,7/26/2025,8/5/2025,1,Approved,,Medicaid,,8/5/2025
+CLM000408,197,340,Robert Wilson,6/5/2025,6/5/2025,99203,New Patient - Level 3,Dr. Lee,170,141.84,141.84,6/8/2025,6/12/2025,1,Approved,,No Insurance,,6/12/2025
+CLM000409,198,341,Harlan Jones,4/1/2025,4/1/2025,81001,Urinalysis,Dr. Lee,15,11.45,0,4/4/2025,4/13/2025,1,Denied,CO-16: Claim lacks information,Medicare,4/18/2025,
+CLM000410,198,341,Harlan Jones,4/1/2025,4/1/2025,81001,Urinalysis,Dr. Lee,15,11.45,0,4/2/2025,4/9/2025,2,Denied,PR-96: Non-covered service,Medicare,4/14/2025,
+CLM000411,198,341,Harlan Jones,4/1/2025,4/1/2025,81001,Urinalysis,Dr. Lee,15,11.45,11.45,4/4/2025,4/11/2025,3,Approved,,Medicare,,4/11/2025
+CLM000412,199,342,Emily Kimmell,1/15/2025,1/15/2025,99213,Office Visit - Level 3,NP Lee,120,99.33,99.33,1/17/2025,1/20/2025,1,Approved,,UnitedHealth,,1/20/2025
+CLM000413,200,343,Thomas Poore,1/20/2025,1/20/2025,93000,EKG with Interpretation,Dr. Patel,75,70.9,70.9,1/22/2025,1/26/2025,1,Approved,,Blue Cross,,1/26/2025
+CLM000414,200,344,Thomas Poore,8/20/2025,8/20/2025,99203,New Patient - Level 3,Dr. Patel,170,139.25,139.25,8/21/2025,8/26/2025,1,Approved,,Blue Cross,,8/26/2025
+CLM000415,201,345,Harold Cunniff,4/26/2025,4/26/2025,99215,Office Visit - Level 5,Dr. Johnson,220,163.96,163.96,4/27/2025,4/30/2025,1,Approved,,Medicaid,,4/30/2025
+CLM000416,202,346,Rosa Garrett,10/8/2025,10/8/2025,99214,Office Visit - Level 4,Dr. Lee,185,168.68,168.68,10/11/2025,10/18/2025,1,Approved,,Medicare,,10/18/2025
+CLM000417,202,347,Rosa Garrett,1/1/2026,1/1/2026,99213,Office Visit - Level 3,Dr. Johnson,120,87.82,87.82,1/4/2026,1/13/2026,1,Approved,,Medicare,,1/13/2026
+CLM000418,203,348,Todd Saine,2/28/2025,2/28/2025,90834,Psychotherapy 45 min,Dr. Lee,130,97.66,0,3/3/2025,3/6/2025,1,Denied,CO-16: Claim lacks information,Aetna,3/11/2025,
+CLM000419,203,348,Todd Saine,2/28/2025,2/28/2025,90834,Psychotherapy 45 min,Dr. Lee,130,97.66,97.66,3/2/2025,3/9/2025,2,Approved,,Aetna,,3/9/2025
+CLM000420,204,349,Alexandra Peters,2/2/2025,2/2/2025,93000,EKG with Interpretation,Dr. Smith,75,57.83,57.83,2/3/2025,2/10/2025,1,Approved,,UnitedHealth,,2/10/2025
+CLM000421,204,350,Alexandra Peters,12/7/2025,12/7/2025,99215,Office Visit - Level 5,Dr. Johnson,220,205.03,205.03,12/8/2025,12/13/2025,1,Approved,,UnitedHealth,,12/13/2025
+CLM000422,205,351,Sara Stone,5/7/2025,5/7/2025,99396,Periodic GYN Exam,Dr. Johnson,145,102.33,102.33,5/8/2025,5/13/2025,1,Approved,,Medicare,,5/13/2025
+CLM000423,206,352,Freida Nesmith,5/1/2025,5/1/2025,90834,Psychotherapy 45 min,Dr. Lee,130,117.19,0,5/2/2025,5/5/2025,1,Denied,CO-45: Claim lacks information,Blue Cross,5/10/2025,
+CLM000424,206,352,Freida Nesmith,5/1/2025,5/1/2025,90834,Psychotherapy 45 min,Dr. Lee,130,117.19,117.19,5/4/2025,5/11/2025,2,Approved,,Blue Cross,,5/11/2025
+CLM000425,206,353,Freida Nesmith,10/28/2025,10/28/2025,84153,PSA Screening,Dr. Patel,40,36.1,36.1,10/29/2025,11/7/2025,1,Approved,,Blue Cross,,11/7/2025
+CLM000426,206,354,Freida Nesmith,1/16/2026,1/16/2026,99214,Office Visit - Level 4,Dr. Smith,185,139.72,139.72,1/17/2026,1/22/2026,1,Approved,,Blue Cross,,1/22/2026
+CLM000427,207,355,William Gunter,3/30/2025,3/30/2025,84153,PSA Screening,Dr. Patel,40,37.18,37.18,3/31/2025,4/6/2025,1,Approved,,No Insurance,,4/6/2025
+CLM000428,208,356,Guillermo Mackinder,3/18/2025,3/18/2025,84439,TSH Test,NP Lee,30,26.03,26.03,3/21/2025,3/30/2025,1,Approved,,Medicare,,3/30/2025
+CLM000429,208,357,Guillermo Mackinder,7/4/2025,7/4/2025,77080,DEXA Scan,Dr. Lee,150,121.73,121.73,7/5/2025,7/14/2025,1,Approved,,Medicare,,7/14/2025
+CLM000430,209,358,Angela Sanford,7/23/2025,7/23/2025,90834,Psychotherapy 45 min,NP Lee,130,114.15,114.15,7/26/2025,8/4/2025,1,Approved,,Aetna,,8/4/2025
+CLM000431,209,359,Angela Sanford,9/7/2025,9/7/2025,99213,Office Visit - Level 3,NP Lee,120,109.52,109.52,9/8/2025,9/15/2025,1,Approved,,Aetna,,9/15/2025
+CLM000432,209,360,Angela Sanford,1/15/2026,1/15/2026,90471,Flu Vaccine Admin,Dr. Johnson,25,18.78,18.78,1/17/2026,1/25/2026,1,Approved,,Aetna,,1/25/2026
+CLM000433,210,361,Harold Murelli,3/26/2025,3/26/2025,77080,DEXA Scan,Dr. Lee,150,117.08,117.08,3/29/2025,4/7/2025,1,Approved,,Medicaid,,4/7/2025
+CLM000434,211,362,Dorothy Kathan,3/17/2025,3/17/2025,84439,TSH Test,Dr. Smith,30,27.29,27.29,3/19/2025,3/24/2025,1,Approved,,Blue Cross,,3/24/2025
+CLM000435,211,363,Dorothy Kathan,12/15/2025,12/15/2025,83036,HbA1c Test,Dr. Smith,25,21.9,21.9,12/18/2025,12/27/2025,1,Approved,,Blue Cross,,12/27/2025
+CLM000436,212,364,Fernando Stewart,6/18/2025,6/18/2025,95810,Polysomnography,Dr. Patel,1200,890.51,890.51,6/19/2025,6/27/2025,1,Approved,,Medicaid,,6/27/2025
+CLM000437,212,365,Fernando Stewart,4/13/2025,4/13/2025,90471,Flu Vaccine Admin,Dr. Lee,25,19.71,19.71,4/16/2025,4/23/2025,1,Approved,,Medicaid,,4/23/2025
+CLM000438,213,366,Erika Rocque,7/18/2025,7/18/2025,90471,Flu Vaccine Admin,Dr. Lee,25,23.12,23.12,7/20/2025,7/23/2025,1,Approved,,Medicare,,7/23/2025
+CLM000439,214,367,Clay Miner,6/3/2025,6/3/2025,94640,Nebulizer Treatment,NP Lee,45,39.22,39.22,6/6/2025,6/10/2025,1,Approved,,Aetna,,6/10/2025
+CLM000440,214,368,Clay Miner,9/5/2025,9/5/2025,95810,Polysomnography,Dr. Johnson,1200,975.67,975.67,9/7/2025,9/15/2025,1,Approved,,Aetna,,9/15/2025
+CLM000441,214,369,Clay Miner,9/17/2025,9/17/2025,76819,Fetal Biophysical Profile,Dr. Lee,180,142.18,142.18,9/19/2025,9/29/2025,1,Approved,,Aetna,,9/29/2025
+CLM000442,214,370,Clay Miner,3/15/2026,3/15/2026,83036,HbA1c Test,Dr. Patel,25,23.18,23.18,3/17/2026,3/25/2026,1,Approved,,Aetna,,3/25/2026
+CLM000443,215,371,Phyllis Bond,4/8/2025,4/8/2025,99214,Office Visit - Level 4,Dr. Smith,185,140.07,140.07,4/10/2025,4/20/2025,1,Approved,,Aetna,,4/20/2025
+CLM000444,216,372,Betty Atkinson,4/14/2025,4/14/2025,76819,Fetal Biophysical Profile,Dr. Patel,180,133.11,133.11,4/17/2025,4/23/2025,1,Approved,,Medicare,,4/23/2025
+CLM000445,216,373,Betty Atkinson,3/21/2025,3/21/2025,76819,Fetal Biophysical Profile,Dr. Smith,180,164.07,0,3/23/2025,3/26/2025,1,Denied,CO-45: Claim lacks information,Medicare,3/31/2025,
+CLM000446,216,373,Betty Atkinson,3/21/2025,3/21/2025,76819,Fetal Biophysical Profile,Dr. Smith,180,164.07,0,3/24/2025,3/29/2025,2,Denied,CO-16: Preventive not covered,Medicare,4/3/2025,
+CLM000447,216,373,Betty Atkinson,3/21/2025,3/21/2025,76819,Fetal Biophysical Profile,Dr. Smith,180,164.07,164.07,3/24/2025,3/27/2025,3,Approved,,Medicare,,3/27/2025
+CLM000448,217,374,Dorothy Mena,6/26/2025,6/26/2025,94640,Nebulizer Treatment,Dr. Johnson,45,34.32,34.32,6/28/2025,7/8/2025,1,Approved,,No Insurance,,7/8/2025
+CLM000449,218,375,Bobby Carr,8/1/2025,8/1/2025,77080,DEXA Scan,NP Lee,150,110.59,110.59,8/3/2025,8/10/2025,1,Approved,,Medicare,,8/10/2025
+CLM000450,219,376,Steven Hernandez,10/13/2025,10/13/2025,99396,Periodic GYN Exam,Dr. Lee,145,133.07,133.07,10/15/2025,10/22/2025,1,Approved,,UnitedHealth,,10/22/2025
+CLM000451,219,377,Steven Hernandez,10/23/2025,10/23/2025,83036,HbA1c Test,Dr. Smith,25,18.54,18.54,10/24/2025,10/27/2025,1,Approved,,UnitedHealth,,10/27/2025
+CLM000452,220,378,Alice Perez,2/13/2025,2/13/2025,84439,TSH Test,Dr. Smith,30,25.29,25.29,2/16/2025,2/21/2025,1,Approved,,UnitedHealth,,2/21/2025
+CLM000453,220,379,Alice Perez,10/24/2025,10/24/2025,95810,Polysomnography,Dr. Patel,1200,926.47,926.47,10/26/2025,10/31/2025,1,Approved,,UnitedHealth,,10/31/2025
+CLM000454,221,380,Frank Hood,10/11/2025,10/11/2025,81001,Urinalysis,Dr. Patel,15,11.39,11.39,10/12/2025,10/16/2025,1,Approved,,Medicare,,10/16/2025
+CLM000455,221,381,Frank Hood,12/14/2025,12/14/2025,95810,Polysomnography,Dr. Lee,1200,860.21,860.21,12/15/2025,12/19/2025,1,Approved,,Medicare,,12/19/2025
+CLM000456,221,382,Frank Hood,1/30/2026,1/30/2026,81001,Urinalysis,NP Lee,15,13.42,13.42,2/1/2026,2/6/2026,1,Approved,,Medicare,,2/6/2026
+CLM000457,222,383,Erik Mendoza,3/5/2025,3/5/2025,81001,Urinalysis,Dr. Johnson,15,11.07,0,3/6/2025,3/9/2025,1,Denied,CO-97: Charge exceeds fee schedule,UnitedHealth,3/14/2025,
+CLM000458,222,383,Erik Mendoza,3/5/2025,3/5/2025,81001,Urinalysis,Dr. Johnson,15,11.07,11.07,3/7/2025,3/10/2025,2,Approved,,UnitedHealth,,3/10/2025
+CLM000459,223,384,Robert Schmitt,2/1/2025,2/1/2025,99396,Periodic GYN Exam,Dr. Patel,145,119.66,0,2/3/2025,2/8/2025,1,Denied,CO-45: Claim lacks information,Medicare,2/13/2025,
+CLM000460,223,384,Robert Schmitt,2/1/2025,2/1/2025,99396,Periodic GYN Exam,Dr. Patel,145,119.66,119.66,2/3/2025,2/8/2025,2,Approved,,Medicare,,2/8/2025
+CLM000461,224,385,Marlene Mcquirk,9/20/2025,9/20/2025,11981,Contraceptive Implant Insert,Dr. Lee,450,410.24,410.24,9/23/2025,10/1/2025,1,Approved,,Aetna,,10/1/2025
+CLM000462,224,386,Marlene Mcquirk,4/4/2025,4/4/2025,84439,TSH Test,Dr. Patel,30,25.3,25.3,4/5/2025,4/15/2025,1,Approved,,Aetna,,4/15/2025
+CLM000463,224,387,Marlene Mcquirk,11/7/2025,11/7/2025,99396,Periodic GYN Exam,Dr. Patel,145,107.85,107.85,11/8/2025,11/13/2025,1,Approved,,Aetna,,11/13/2025
+CLM000464,224,388,Marlene Mcquirk,3/13/2026,3/13/2026,99215,Office Visit - Level 5,Dr. Lee,220,189.21,189.21,3/14/2026,3/23/2026,1,Approved,,Aetna,,3/23/2026
+CLM000465,225,389,Jan Haight,8/15/2025,8/15/2025,90471,Flu Vaccine Admin,Dr. Patel,25,18.35,18.35,8/18/2025,8/28/2025,1,Approved,,UnitedHealth,,8/28/2025
+CLM000466,225,390,Jan Haight,12/10/2025,12/10/2025,99213,Office Visit - Level 3,Dr. Lee,120,104.33,104.33,12/13/2025,12/22/2025,1,Approved,,UnitedHealth,,12/22/2025
+CLM000467,226,391,Maria Painter,1/13/2025,1/13/2025,11981,Contraceptive Implant Insert,Dr. Patel,450,414.99,414.99,1/16/2025,1/24/2025,1,Approved,,Medicare,,1/24/2025
+CLM000468,227,392,John Uziel,6/15/2025,6/15/2025,76819,Fetal Biophysical Profile,Dr. Smith,180,161.39,161.39,6/18/2025,6/27/2025,1,Approved,,UnitedHealth,,6/27/2025
+CLM000469,228,393,Elizabeth Jones,8/17/2025,8/17/2025,11981,Contraceptive Implant Insert,NP Lee,450,399.56,399.56,8/19/2025,8/24/2025,1,Approved,,UnitedHealth,,8/24/2025
+CLM000470,228,394,Elizabeth Jones,2/21/2025,2/21/2025,95810,Polysomnography,Dr. Smith,1200,990.95,990.95,2/22/2025,2/28/2025,1,Approved,,UnitedHealth,,2/28/2025
+CLM000471,229,395,Linda Vaccaro,4/18/2025,4/18/2025,11981,Contraceptive Implant Insert,Dr. Johnson,450,323.26,0,4/20/2025,4/24/2025,1,Denied,OA-23: Non-covered service,UnitedHealth,4/29/2025,
+CLM000472,229,395,Linda Vaccaro,4/18/2025,4/18/2025,11981,Contraceptive Implant Insert,Dr. Johnson,450,323.26,0,4/20/2025,4/29/2025,2,Denied,CO-97: Service included in another,UnitedHealth,5/4/2025,
+CLM000473,229,395,Linda Vaccaro,4/18/2025,4/18/2025,11981,Contraceptive Implant Insert,Dr. Johnson,450,323.26,323.26,4/19/2025,4/27/2025,3,Approved,,UnitedHealth,,4/27/2025
+CLM000474,229,396,Linda Vaccaro,10/31/2025,10/31/2025,84153,PSA Screening,Dr. Patel,40,32.87,32.87,11/1/2025,11/10/2025,1,Approved,,UnitedHealth,,11/10/2025
+CLM000475,229,397,Linda Vaccaro,11/26/2025,11/26/2025,99215,Office Visit - Level 5,NP Lee,220,196.63,196.63,11/28/2025,12/3/2025,1,Approved,,UnitedHealth,,12/3/2025
+CLM000476,230,398,Michael Greer,6/5/2025,6/5/2025,94640,Nebulizer Treatment,Dr. Patel,45,38.8,38.8,6/6/2025,6/11/2025,1,Approved,,Aetna,,6/11/2025
+CLM000477,231,399,Carol Powell,9/25/2025,9/25/2025,90471,Flu Vaccine Admin,NP Lee,25,17.6,17.6,9/27/2025,10/4/2025,1,Approved,,Medicaid,,10/4/2025
+CLM000478,231,400,Carol Powell,11/2/2025,11/2/2025,93000,EKG with Interpretation,NP Lee,75,61.63,61.63,11/4/2025,11/12/2025,1,Approved,,Medicaid,,11/12/2025
+CLM000479,231,401,Carol Powell,11/15/2025,11/15/2025,93000,EKG with Interpretation,Dr. Johnson,75,69.04,69.04,11/17/2025,11/20/2025,1,Approved,,Medicaid,,11/20/2025
+CLM000480,232,402,William Byrd,8/31/2025,8/31/2025,84153,PSA Screening,Dr. Smith,40,30.45,30.45,9/3/2025,9/7/2025,1,Approved,,UnitedHealth,,9/7/2025
+CLM000481,233,403,Edwina Mcclinton,2/22/2025,2/22/2025,99213,Office Visit - Level 3,Dr. Lee,120,92.86,92.86,2/24/2025,3/5/2025,1,Approved,,No Insurance,,3/5/2025
+CLM000482,234,404,Concepcion Sledge,2/4/2025,2/4/2025,90834,Psychotherapy 45 min,Dr. Johnson,130,119.83,0,2/5/2025,2/12/2025,1,Denied,CO-97: Preventive not covered,Blue Cross,2/17/2025,
+CLM000483,234,404,Concepcion Sledge,2/4/2025,2/4/2025,90834,Psychotherapy 45 min,Dr. Johnson,130,119.83,119.83,2/7/2025,2/17/2025,2,Approved,,Blue Cross,,2/17/2025
+CLM000484,235,405,Bertha Vigil,5/30/2025,5/30/2025,99214,Office Visit - Level 4,Dr. Smith,185,131.37,0,6/1/2025,6/5/2025,1,Denied,CO-97: Service included in another,UnitedHealth,6/10/2025,
+CLM000485,235,405,Bertha Vigil,5/30/2025,5/30/2025,99214,Office Visit - Level 4,Dr. Smith,185,131.37,0,5/31/2025,6/7/2025,2,Denied,OA-23: Charge exceeds fee schedule,UnitedHealth,6/12/2025,
+CLM000486,235,405,Bertha Vigil,5/30/2025,5/30/2025,99214,Office Visit - Level 4,Dr. Smith,185,131.37,131.37,5/31/2025,6/4/2025,3,Approved,,UnitedHealth,,6/4/2025
+CLM000487,235,406,Bertha Vigil,3/28/2025,3/28/2025,90834,Psychotherapy 45 min,Dr. Lee,130,95.74,95.74,3/30/2025,4/2/2025,1,Approved,,UnitedHealth,,4/2/2025
+CLM000488,236,407,Nola Troise,6/19/2025,6/19/2025,76819,Fetal Biophysical Profile,Dr. Patel,180,127.11,127.11,6/22/2025,6/30/2025,1,Approved,,Aetna,,6/30/2025
+CLM000489,237,408,Linda Jones,5/6/2025,5/6/2025,90834,Psychotherapy 45 min,Dr. Patel,130,91.78,91.78,5/9/2025,5/19/2025,1,Approved,,UnitedHealth,,5/19/2025
+CLM000490,237,409,Linda Jones,8/4/2025,8/4/2025,94640,Nebulizer Treatment,Dr. Smith,45,35.4,35.4,8/6/2025,8/9/2025,1,Approved,,UnitedHealth,,8/9/2025
+CLM000491,238,410,Frances Mccall,5/24/2025,5/24/2025,99396,Periodic GYN Exam,Dr. Patel,145,130.54,130.54,5/26/2025,6/5/2025,1,Approved,,UnitedHealth,,6/5/2025
+CLM000492,239,411,Ruth Northcutt,4/23/2025,4/23/2025,90834,Psychotherapy 45 min,Dr. Smith,130,105.09,105.09,4/26/2025,4/30/2025,1,Approved,,No Insurance,,4/30/2025
+CLM000493,240,412,Mark Donnelly,8/10/2025,8/10/2025,84439,TSH Test,Dr. Johnson,30,28.49,28.49,8/12/2025,8/20/2025,1,Approved,,Medicare,,8/20/2025
+CLM000494,241,413,Zachary Stonis,6/18/2025,6/18/2025,81001,Urinalysis,NP Lee,15,12.98,12.98,6/21/2025,6/28/2025,1,Approved,,UnitedHealth,,6/28/2025
+CLM000495,242,414,Joshua Cisneros,10/10/2025,10/10/2025,95810,Polysomnography,Dr. Patel,1200,883.19,883.19,10/11/2025,10/15/2025,1,Approved,,Medicaid,,10/15/2025
+CLM000496,242,415,Joshua Cisneros,11/11/2025,11/11/2025,59400,OB Global Care,Dr. Smith,1200,1025.06,1025.06,11/12/2025,11/15/2025,1,Approved,,Medicaid,,11/15/2025
+CLM000497,243,416,Kristine Theriot,10/21/2025,10/21/2025,76819,Fetal Biophysical Profile,Dr. Patel,180,127.98,127.98,10/22/2025,10/28/2025,1,Approved,,UnitedHealth,,10/28/2025
+CLM000498,243,417,Kristine Theriot,3/29/2025,3/29/2025,99203,New Patient - Level 3,Dr. Patel,170,136.78,136.78,3/30/2025,4/8/2025,1,Approved,,UnitedHealth,,4/8/2025
+CLM000499,244,418,Andrew Sherman,9/2/2025,9/2/2025,99215,Office Visit - Level 5,Dr. Smith,220,184.09,184.09,9/3/2025,9/6/2025,1,Approved,,Aetna,,9/6/2025
+CLM000500,244,419,Andrew Sherman,12/9/2025,12/9/2025,11981,Contraceptive Implant Insert,Dr. Johnson,450,426.49,426.49,12/10/2025,12/17/2025,1,Approved,,Aetna,,12/17/2025
+CLM000501,245,420,Phyllis Hanks,3/31/2025,3/31/2025,94640,Nebulizer Treatment,Dr. Lee,45,39.68,39.68,4/1/2025,4/11/2025,1,Approved,,Medicare,,4/11/2025
+CLM000502,245,421,Phyllis Hanks,5/8/2025,5/8/2025,59400,OB Global Care,Dr. Smith,1200,1114.54,1114.54,5/11/2025,5/21/2025,1,Approved,,Medicare,,5/21/2025
+CLM000503,246,422,Donna Diaz,4/10/2025,4/10/2025,99213,Office Visit - Level 3,Dr. Smith,120,87.43,87.43,4/12/2025,4/20/2025,1,Approved,,No Insurance,,4/20/2025
+CLM000504,247,423,Corinne Cox,2/9/2025,2/9/2025,99214,Office Visit - Level 4,Dr. Lee,185,168.84,0,2/11/2025,2/19/2025,1,Denied,CO-97: Duplicate service,No Insurance,2/24/2025,
+CLM000505,247,423,Corinne Cox,2/9/2025,2/9/2025,99214,Office Visit - Level 4,Dr. Lee,185,168.84,168.84,2/11/2025,2/16/2025,2,Approved,,No Insurance,,2/16/2025
+CLM000506,248,424,Matthew Holland,4/13/2025,4/13/2025,99214,Office Visit - Level 4,Dr. Johnson,185,160.38,0,4/16/2025,4/23/2025,1,Denied,OA-23: Charge exceeds fee schedule,UnitedHealth,4/28/2025,
+CLM000507,248,424,Matthew Holland,4/13/2025,4/13/2025,99214,Office Visit - Level 4,Dr. Johnson,185,160.38,160.38,4/14/2025,4/17/2025,2,Approved,,UnitedHealth,,4/17/2025
+CLM000508,248,425,Matthew Holland,3/20/2025,3/20/2025,11981,Contraceptive Implant Insert,Dr. Johnson,450,363.81,363.81,3/23/2025,3/30/2025,1,Approved,,UnitedHealth,,3/30/2025
+CLM000509,248,426,Matthew Holland,7/24/2025,7/24/2025,99203,New Patient - Level 3,Dr. Smith,170,140.2,140.2,7/26/2025,7/29/2025,1,Approved,,UnitedHealth,,7/29/2025
+CLM000510,249,427,Rosemary Saunders,2/18/2025,2/18/2025,84153,PSA Screening,Dr. Johnson,40,37.52,37.52,2/20/2025,2/24/2025,1,Approved,,Medicaid,,2/24/2025
+CLM000511,250,428,Douglas Testa,1/31/2025,1/31/2025,84439,TSH Test,Dr. Smith,30,27.18,27.18,2/1/2025,2/7/2025,1,Approved,,Aetna,,2/7/2025
+CLM000512,250,429,Douglas Testa,7/26/2025,7/26/2025,90471,Flu Vaccine Admin,NP Lee,25,20.4,20.4,7/27/2025,8/4/2025,1,Approved,,Aetna,,8/4/2025
+CLM000513,251,430,Colin Rodrigue,2/3/2025,2/3/2025,77080,DEXA Scan,Dr. Smith,150,120.47,120.47,2/6/2025,2/14/2025,1,Approved,,Medicare,,2/14/2025
+CLM000514,251,431,Colin Rodrigue,10/22/2025,10/22/2025,93000,EKG with Interpretation,Dr. Johnson,75,58.11,58.11,10/25/2025,11/4/2025,1,Approved,,Medicare,,11/4/2025
+CLM000515,252,432,Clarice Langley,8/10/2025,8/10/2025,99396,Periodic GYN Exam,Dr. Lee,145,135.88,135.88,8/12/2025,8/15/2025,1,Approved,,Medicaid,,8/15/2025
+CLM000516,252,433,Clarice Langley,12/26/2025,12/26/2025,83036,HbA1c Test,Dr. Lee,25,20.22,20.22,12/27/2025,1/5/2026,1,Approved,,Medicaid,,1/5/2026
+CLM000517,253,434,William Henderson,7/11/2025,7/11/2025,77080,DEXA Scan,Dr. Patel,150,122.74,122.74,7/13/2025,7/17/2025,1,Approved,,Medicare,,7/17/2025
+CLM000518,253,435,William Henderson,12/2/2025,12/2/2025,77080,DEXA Scan,Dr. Patel,150,116.55,116.55,12/4/2025,12/13/2025,1,Approved,,Medicare,,12/13/2025
+CLM000519,253,436,William Henderson,6/12/2025,6/12/2025,99396,Periodic GYN Exam,Dr. Smith,145,122.83,122.83,6/13/2025,6/20/2025,1,Approved,,Medicare,,6/20/2025
+CLM000520,253,437,William Henderson,10/24/2025,10/24/2025,99215,Office Visit - Level 5,Dr. Lee,220,167.38,167.38,10/26/2025,10/31/2025,1,Approved,,Medicare,,10/31/2025
+CLM000521,254,438,Darlene Lasley,6/7/2025,6/7/2025,83036,HbA1c Test,Dr. Patel,25,21.24,21.24,6/8/2025,6/12/2025,1,Approved,,No Insurance,,6/12/2025
+CLM000522,255,439,Richard Kelly,4/9/2025,4/9/2025,93000,EKG with Interpretation,Dr. Patel,75,54.04,54.04,4/10/2025,4/15/2025,1,Approved,,No Insurance,,4/15/2025
+CLM000523,256,440,James Duncan,9/24/2025,9/24/2025,90471,Flu Vaccine Admin,NP Lee,25,20.88,20.88,9/25/2025,9/30/2025,1,Approved,,Blue Cross,,9/30/2025
+CLM000524,257,441,Audrey Jeffrie,9/29/2025,9/29/2025,94640,Nebulizer Treatment,Dr. Lee,45,42.66,42.66,9/30/2025,10/3/2025,1,Approved,,Blue Cross,,10/3/2025
+CLM000525,257,442,Audrey Jeffrie,9/27/2025,9/27/2025,99213,Office Visit - Level 3,Dr. Lee,120,88,0,9/29/2025,10/7/2025,1,Denied,CO-97: Preventive not covered,Blue Cross,10/12/2025,
+CLM000526,257,442,Audrey Jeffrie,9/27/2025,9/27/2025,99213,Office Visit - Level 3,Dr. Lee,120,88,0,9/28/2025,10/1/2025,2,Denied,CO-45: Service included in another,Blue Cross,10/6/2025,
+CLM000527,257,442,Audrey Jeffrie,9/27/2025,9/27/2025,99213,Office Visit - Level 3,Dr. Lee,120,88,88,9/29/2025,10/3/2025,3,Approved,,Blue Cross,,10/3/2025
+CLM000528,258,443,Barry Little,6/4/2025,6/4/2025,59400,OB Global Care,Dr. Patel,1200,851.68,851.68,6/5/2025,6/8/2025,1,Approved,,Medicare,,6/8/2025
+CLM000529,258,444,Barry Little,10/25/2025,10/25/2025,99214,Office Visit - Level 4,Dr. Lee,185,167.49,167.49,10/26/2025,11/4/2025,1,Approved,,Medicare,,11/4/2025
+CLM000530,259,445,Maria Dinkins,10/15/2025,10/15/2025,93000,EKG with Interpretation,Dr. Johnson,75,67.95,67.95,10/17/2025,10/24/2025,1,Approved,,No Insurance,,10/24/2025
+CLM000531,259,446,Maria Dinkins,5/6/2025,5/6/2025,84439,TSH Test,Dr. Lee,30,25.62,25.62,5/9/2025,5/16/2025,1,Approved,,No Insurance,,5/16/2025
+CLM000532,260,447,Ryan Layne,6/1/2025,6/1/2025,94640,Nebulizer Treatment,NP Lee,45,33.06,33.06,6/3/2025,6/8/2025,1,Approved,,Aetna,,6/8/2025
+CLM000533,260,448,Ryan Layne,8/9/2025,8/9/2025,99203,New Patient - Level 3,Dr. Smith,170,146.35,146.35,8/10/2025,8/20/2025,1,Approved,,Aetna,,8/20/2025
+CLM000534,261,449,Jeff Wilson,6/22/2025,6/22/2025,77080,DEXA Scan,Dr. Patel,150,127.74,127.74,6/23/2025,7/2/2025,1,Approved,,Blue Cross,,7/2/2025
+CLM000535,261,450,Jeff Wilson,3/29/2025,3/29/2025,84153,PSA Screening,Dr. Johnson,40,36.52,36.52,4/1/2025,4/11/2025,1,Approved,,Blue Cross,,4/11/2025
+CLM000536,262,451,Alexander Smith,4/2/2025,4/2/2025,99213,Office Visit - Level 3,Dr. Lee,120,108.31,108.31,4/5/2025,4/12/2025,1,Approved,,UnitedHealth,,4/12/2025
+CLM000537,262,452,Alexander Smith,6/9/2025,6/9/2025,76819,Fetal Biophysical Profile,Dr. Lee,180,139.21,139.21,6/11/2025,6/20/2025,1,Approved,,UnitedHealth,,6/20/2025
+CLM000538,262,453,Alexander Smith,5/10/2025,5/10/2025,99203,New Patient - Level 3,Dr. Patel,170,153.3,153.3,5/12/2025,5/20/2025,1,Approved,,UnitedHealth,,5/20/2025
+CLM000539,262,454,Alexander Smith,1/12/2026,1/12/2026,93000,EKG with Interpretation,Dr. Patel,75,56.45,56.45,1/15/2026,1/20/2026,1,Approved,,UnitedHealth,,1/20/2026
+CLM000540,263,455,Elizabeth Nipp,6/10/2025,6/10/2025,99213,Office Visit - Level 3,Dr. Patel,120,85.1,85.1,6/11/2025,6/16/2025,1,Approved,,Blue Cross,,6/16/2025
+CLM000541,263,456,Elizabeth Nipp,9/8/2025,9/8/2025,83036,HbA1c Test,Dr. Smith,25,18.17,18.17,9/9/2025,9/13/2025,1,Approved,,Blue Cross,,9/13/2025
+CLM000542,264,457,Josephine Koetje,5/2/2025,5/2/2025,90834,Psychotherapy 45 min,Dr. Smith,130,100.18,100.18,5/4/2025,5/10/2025,1,Approved,,No Insurance,,5/10/2025
+CLM000543,264,458,Josephine Koetje,4/14/2025,4/14/2025,90471,Flu Vaccine Admin,Dr. Smith,25,21.99,21.99,4/15/2025,4/22/2025,1,Approved,,No Insurance,,4/22/2025
+CLM000544,265,459,Zada Cornejo,8/11/2025,8/11/2025,99214,Office Visit - Level 4,Dr. Johnson,185,172.86,172.86,8/13/2025,8/16/2025,1,Approved,,UnitedHealth,,8/16/2025
+CLM000545,265,460,Zada Cornejo,10/1/2025,10/1/2025,84153,PSA Screening,Dr. Smith,40,31.64,31.64,10/3/2025,10/7/2025,1,Approved,,UnitedHealth,,10/7/2025
+CLM000546,265,461,Zada Cornejo,8/2/2025,8/2/2025,99203,New Patient - Level 3,NP Lee,170,121.08,0,8/4/2025,8/13/2025,1,Denied,CO-45: Non-covered service,UnitedHealth,8/18/2025,
+CLM000547,265,461,Zada Cornejo,8/2/2025,8/2/2025,99203,New Patient - Level 3,NP Lee,170,121.08,121.08,8/4/2025,8/13/2025,2,Approved,,UnitedHealth,,8/13/2025
+CLM000548,265,462,Zada Cornejo,11/8/2025,11/8/2025,99213,Office Visit - Level 3,Dr. Lee,120,107.51,0,11/10/2025,11/15/2025,1,Denied,CO-97: Duplicate service,UnitedHealth,11/20/2025,
+CLM000549,265,462,Zada Cornejo,11/8/2025,11/8/2025,99213,Office Visit - Level 3,Dr. Lee,120,107.51,107.51,11/11/2025,11/20/2025,2,Approved,,UnitedHealth,,11/20/2025
+CLM000550,266,463,Mary Norwood,8/3/2025,8/3/2025,95810,Polysomnography,Dr. Lee,1200,1037.52,0,8/6/2025,8/11/2025,1,Denied,CO-16: Charge exceeds fee schedule,No Insurance,8/16/2025,
+CLM000551,266,463,Mary Norwood,8/3/2025,8/3/2025,95810,Polysomnography,Dr. Lee,1200,1037.52,1037.52,8/5/2025,8/14/2025,2,Approved,,No Insurance,,8/14/2025
+CLM000552,266,464,Mary Norwood,5/15/2025,5/15/2025,81001,Urinalysis,Dr. Patel,15,10.85,0,5/17/2025,5/22/2025,1,Denied,CO-16: Charge exceeds fee schedule,No Insurance,5/27/2025,
+CLM000553,266,464,Mary Norwood,5/15/2025,5/15/2025,81001,Urinalysis,Dr. Patel,15,10.85,10.85,5/16/2025,5/26/2025,2,Approved,,No Insurance,,5/26/2025
+CLM000554,267,465,Rochelle Smith,9/30/2025,9/30/2025,99203,New Patient - Level 3,Dr. Smith,170,159.68,0,10/3/2025,10/8/2025,1,Denied,PR-96: Claim lacks information,No Insurance,10/13/2025,
+CLM000555,267,465,Rochelle Smith,9/30/2025,9/30/2025,99203,New Patient - Level 3,Dr. Smith,170,159.68,159.68,10/1/2025,10/9/2025,2,Approved,,No Insurance,,10/9/2025
+CLM000556,267,466,Rochelle Smith,12/10/2025,12/10/2025,99213,Office Visit - Level 3,Dr. Smith,120,105.34,105.34,12/12/2025,12/20/2025,1,Approved,,No Insurance,,12/20/2025
+CLM000557,267,467,Rochelle Smith,5/21/2025,5/21/2025,77080,DEXA Scan,Dr. Johnson,150,105.1,105.1,5/24/2025,5/30/2025,1,Approved,,No Insurance,,5/30/2025
+CLM000558,267,468,Rochelle Smith,11/30/2025,11/30/2025,81001,Urinalysis,Dr. Patel,15,11.29,11.29,12/3/2025,12/10/2025,1,Approved,,No Insurance,,12/10/2025
+CLM000559,268,469,Barbara Smith,7/1/2025,7/1/2025,99203,New Patient - Level 3,Dr. Patel,170,141.56,0,7/4/2025,7/10/2025,1,Denied,PR-96: Duplicate service,No Insurance,7/15/2025,
+CLM000560,268,469,Barbara Smith,7/1/2025,7/1/2025,99203,New Patient - Level 3,Dr. Patel,170,141.56,141.56,7/2/2025,7/12/2025,2,Approved,,No Insurance,,7/12/2025
+CLM000561,269,470,Joan Floyd,8/11/2025,8/11/2025,84439,TSH Test,Dr. Smith,30,28.23,28.23,8/13/2025,8/23/2025,1,Approved,,Aetna,,8/23/2025
+CLM000562,270,471,Dorothy Reyna,2/25/2025,2/25/2025,99214,Office Visit - Level 4,NP Lee,185,131.56,131.56,2/27/2025,3/3/2025,1,Approved,,Aetna,,3/3/2025
+CLM000563,271,472,Rita Verret,5/7/2025,5/7/2025,93000,EKG with Interpretation,NP Lee,75,61.4,0,5/9/2025,5/15/2025,1,Denied,CO-97: Preventive not covered,Blue Cross,5/20/2025,
+CLM000564,271,472,Rita Verret,5/7/2025,5/7/2025,93000,EKG with Interpretation,NP Lee,75,61.4,61.4,5/8/2025,5/18/2025,2,Approved,,Blue Cross,,5/18/2025
+CLM000565,271,473,Rita Verret,4/10/2025,4/10/2025,76819,Fetal Biophysical Profile,Dr. Smith,180,137.91,0,4/11/2025,4/17/2025,1,Denied,CO-97: Preventive not covered,Blue Cross,4/22/2025,
+CLM000566,271,473,Rita Verret,4/10/2025,4/10/2025,76819,Fetal Biophysical Profile,Dr. Smith,180,137.91,137.91,4/12/2025,4/21/2025,2,Approved,,Blue Cross,,4/21/2025
+CLM000567,271,474,Rita Verret,12/1/2025,12/1/2025,81001,Urinalysis,Dr. Smith,15,11.5,11.5,12/2/2025,12/8/2025,1,Approved,,Blue Cross,,12/8/2025
+CLM000568,272,475,Starla Therrien,4/19/2025,4/19/2025,77080,DEXA Scan,Dr. Smith,150,140.7,140.7,4/21/2025,4/24/2025,1,Approved,,No Insurance,,4/24/2025
+CLM000569,272,476,Starla Therrien,8/11/2025,8/11/2025,84439,TSH Test,Dr. Smith,30,24.23,0,8/13/2025,8/22/2025,1,Denied,CO-16: Preventive not covered,No Insurance,8/27/2025,
+CLM000570,272,476,Starla Therrien,8/11/2025,8/11/2025,84439,TSH Test,Dr. Smith,30,24.23,24.23,8/14/2025,8/21/2025,2,Approved,,No Insurance,,8/21/2025
+CLM000571,273,477,Richard Roach,3/20/2025,3/20/2025,99396,Periodic GYN Exam,Dr. Johnson,145,129.37,129.37,3/22/2025,3/28/2025,1,Approved,,Aetna,,3/28/2025
+CLM000572,273,478,Richard Roach,4/5/2025,4/5/2025,93000,EKG with Interpretation,Dr. Smith,75,62.51,62.51,4/6/2025,4/12/2025,1,Approved,,Aetna,,4/12/2025
+CLM000573,274,479,Tracy Funk,4/16/2025,4/16/2025,99214,Office Visit - Level 4,Dr. Patel,185,172.31,172.31,4/19/2025,4/27/2025,1,Approved,,Medicare,,4/27/2025
+CLM000574,274,480,Tracy Funk,6/10/2025,6/10/2025,90471,Flu Vaccine Admin,Dr. Smith,25,18.61,18.61,6/11/2025,6/20/2025,1,Approved,,Medicare,,6/20/2025
+CLM000575,275,481,Shawn Daniels,10/9/2025,10/9/2025,99396,Periodic GYN Exam,Dr. Patel,145,104.39,104.39,10/11/2025,10/14/2025,1,Approved,,UnitedHealth,,10/14/2025
+CLM000576,276,482,Joel Thames,7/22/2025,7/22/2025,95810,Polysomnography,Dr. Smith,1200,869.84,0,7/25/2025,8/1/2025,1,Denied,CO-45: Duplicate service,UnitedHealth,8/6/2025,
+CLM000577,276,482,Joel Thames,7/22/2025,7/22/2025,95810,Polysomnography,Dr. Smith,1200,869.84,869.84,7/24/2025,7/31/2025,2,Approved,,UnitedHealth,,7/31/2025
+CLM000578,277,483,Mary Bell,7/26/2025,7/26/2025,11981,Contraceptive Implant Insert,Dr. Patel,450,361.75,0,7/27/2025,8/1/2025,1,Denied,CO-97: Claim lacks information,Medicare,8/6/2025,
+CLM000579,277,483,Mary Bell,7/26/2025,7/26/2025,11981,Contraceptive Implant Insert,Dr. Patel,450,361.75,361.75,7/28/2025,8/4/2025,2,Approved,,Medicare,,8/4/2025
+CLM000580,278,484,Emil Yancey,8/16/2025,8/16/2025,83036,HbA1c Test,Dr. Smith,25,23.74,23.74,8/19/2025,8/23/2025,1,Approved,,Medicare,,8/23/2025
+CLM000581,278,485,Emil Yancey,2/28/2025,2/28/2025,59400,OB Global Care,NP Lee,1200,862.87,862.87,3/1/2025,3/4/2025,1,Approved,,Medicare,,3/4/2025
+CLM000582,279,486,Shirley Besse,6/20/2025,6/20/2025,84439,TSH Test,Dr. Smith,30,28.15,28.15,6/22/2025,6/27/2025,1,Approved,,UnitedHealth,,6/27/2025
+CLM000583,280,487,Doris Walker,8/17/2025,8/17/2025,77080,DEXA Scan,Dr. Lee,150,109.25,109.25,8/18/2025,8/28/2025,1,Approved,,UnitedHealth,,8/28/2025
+CLM000584,281,488,Crystal Parduhn,9/10/2025,9/10/2025,59400,OB Global Care,NP Lee,1200,993.23,993.23,9/13/2025,9/20/2025,1,Approved,,Medicare,,9/20/2025
+CLM000585,281,489,Crystal Parduhn,6/23/2025,6/23/2025,99214,Office Visit - Level 4,Dr. Johnson,185,165.83,165.83,6/24/2025,7/2/2025,1,Approved,,Medicare,,7/2/2025
+CLM000586,282,490,Christian Hooks,3/15/2025,3/15/2025,99214,Office Visit - Level 4,Dr. Patel,185,137.66,137.66,3/18/2025,3/25/2025,1,Approved,,Blue Cross,,3/25/2025
+CLM000587,282,491,Christian Hooks,2/24/2025,2/24/2025,84439,TSH Test,Dr. Smith,30,26.44,0,2/27/2025,3/3/2025,1,Denied,CO-16: Charge exceeds fee schedule,Blue Cross,3/8/2025,
+CLM000588,282,491,Christian Hooks,2/24/2025,2/24/2025,84439,TSH Test,Dr. Smith,30,26.44,26.44,2/25/2025,3/5/2025,2,Approved,,Blue Cross,,3/5/2025
+CLM000589,282,492,Christian Hooks,8/14/2025,8/14/2025,11981,Contraceptive Implant Insert,Dr. Lee,450,333.04,333.04,8/17/2025,8/23/2025,1,Approved,,Blue Cross,,8/23/2025
+CLM000590,282,493,Christian Hooks,6/28/2025,6/28/2025,99213,Office Visit - Level 3,NP Lee,120,98.36,0,7/1/2025,7/9/2025,1,Denied,CO-16: Service included in another,Blue Cross,7/14/2025,
+CLM000591,282,493,Christian Hooks,6/28/2025,6/28/2025,99213,Office Visit - Level 3,NP Lee,120,98.36,98.36,6/30/2025,7/9/2025,2,Approved,,Blue Cross,,7/9/2025
+CLM000592,283,494,Jeffrey Rogers,4/5/2025,4/5/2025,59400,OB Global Care,Dr. Lee,1200,871.07,871.07,4/7/2025,4/13/2025,1,Approved,,Blue Cross,,4/13/2025
+CLM000593,284,495,Ronald Matt,1/6/2025,1/6/2025,81001,Urinalysis,Dr. Smith,15,11.13,11.13,1/8/2025,1/12/2025,1,Approved,,Blue Cross,,1/12/2025
+CLM000594,285,496,Mary Ortega,2/19/2025,2/19/2025,93000,EKG with Interpretation,Dr. Smith,75,70.8,70.8,2/22/2025,3/4/2025,1,Approved,,Aetna,,3/4/2025
+CLM000595,285,497,Mary Ortega,5/31/2025,5/31/2025,95810,Polysomnography,Dr. Smith,1200,1007.24,1007.24,6/2/2025,6/10/2025,1,Approved,,Aetna,,6/10/2025
+CLM000596,286,498,Jean Sova,3/20/2025,3/20/2025,77080,DEXA Scan,Dr. Johnson,150,112.47,112.47,3/22/2025,3/28/2025,1,Approved,,Medicaid,,3/28/2025
+CLM000597,287,499,Gloria Jackson,9/7/2025,9/7/2025,84439,TSH Test,NP Lee,30,21.03,21.03,9/10/2025,9/18/2025,1,Approved,,Blue Cross,,9/18/2025
+CLM000598,287,500,Gloria Jackson,4/26/2025,4/26/2025,93000,EKG with Interpretation,Dr. Johnson,75,64.66,64.66,4/27/2025,5/5/2025,1,Approved,,Blue Cross,,5/5/2025
